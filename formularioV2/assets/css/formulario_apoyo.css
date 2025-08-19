@@ -1,0 +1,75 @@
+.helper_data{
+	/*background-image:url('https://www.semana.com/resizer/a6G6Cvb-79rpy1tYWYh29H_kOoo=/960x540/filters:format(jpg):quality(70)/cloudfront-us-east-1.images.arcpublishing.com/semana/UQENJH3NI5DVBLYGH5VCKEZPXI.jpg');*/
+   /*background-image:url('https://www.supertransporte.gov.co/documentos/2022/Febrero/OTIC_22/imagen-43.png');*/
+   /*background-image:url('https://www.youtube.com/watch?v=IrNdM_VlvGk');*/
+   background-image:url('');
+   background-size: cover;
+   background-position: center;
+   font-weight: bold;
+   text-align: center;
+   font-weight: bold;
+}
+.active span.green{
+   background:  #76be55;
+   color:white;
+   font-size: 10;
+}
+.tarjeta h3 span{
+   background: #3366cc;
+}
+fieldset input {
+   background-color: #adcf9d !important;
+}
+select option{
+   background-color: #adcf9d !important;
+}
+select {
+   background-color: #adcf9d !important;
+}
+.btn-clear {
+    background: linear-gradient(to left, #ffffff 50%, #3366cc 50%) right;
+    background-color: #ffffff;
+    background-size: 200%;
+    transition: .3s ease-out;
+
+}
+.file_container{
+        background-color:#ace5e2;
+}
+.btnUpload{
+     background: url('../images/imagenes cps-13.png');
+     background-repeat: no-repeat;
+     background-position: center;
+     background-size:contain;
+}
+.dropzone {
+     background: #3366cc;
+}
+.final{
+
+}
+
+/*Para formulario de asistencia técnica*/
+#plans .description{
+    border-top: 1px solid  #3366cc;
+}
+
+#plans .description h2 {
+    text-transform: uppercase;
+    font-family: 'Oswald', sans-serif;
+    border-color:  hsl(239, 100%, 68%);
+    border-left: 1px solid  #3366cc;
+    border-bottom: 1px solid  #3366cc;
+    border-right: 1px solid  #3366cc;
+    border-top: 2px solid #fff;
+    padding: 0rem 1rem 0.5rem;
+        margin-top: -1px;
+    font-weight: 100;
+    color: rgba(0,0,0,.7);
+}
+
+
+
+
+
+	    

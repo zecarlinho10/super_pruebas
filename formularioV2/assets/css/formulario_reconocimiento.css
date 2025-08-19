@@ -1,0 +1,71 @@
+.helper_data{
+    background-image:url('../images/imagenes cps-15.png');
+    background-size: cover;
+    color:black;
+}
+img.logo{
+   filter: invert(100%);
+}
+.active span.green{
+   background: #ffa52c;
+   color:white;
+}
+.tarjeta h3 span{
+   background: #ffa52c;
+}
+fieldset input {
+   background-color: #f6dabc !important;
+}
+select option{
+   background-color: #f6dabc !important;
+}
+select {
+   background-color: #f6dabc !important;
+}
+.btn-clear {
+    background: linear-gradient(to left, #ffffff 50%, #ffa52c 50%) right;
+    background-color: #ffffff;
+    background-size: 200%;
+    transition: .3s ease-out;
+
+}
+.file_container{
+    background-color:#f6dabc;
+}
+
+.btnUpload{
+     background: url('../images/imagenes cps-25.png');
+     background-repeat: no-repeat;
+     background-position: center;
+     background-size:contain;
+}
+.dropzone {
+     background: #ffa52c;
+}
+#plans .description {
+    border-top: 1px solid #f7941c;
+}
+
+#plans .description h2 {
+    text-transform: uppercase;
+    font-family: 'Oswald', sans-serif;
+    border-color: #f7941c;
+    border-left: 1px solid #f7941c;
+    border-bottom: 1px solid #f7941c;
+    border-right: 1px solid #f7941c;
+    border-top: 2px solid #fff;
+    padding: 0rem 1rem 0.5rem;
+    display: inline-block;
+    margin-top: -1px;
+    font-weight: 100;
+    color: rgba(0,0,0,.7);
+}
+
+
+
+
+
+   
+   
+
+

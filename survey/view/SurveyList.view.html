@@ -1,0 +1,66 @@
+{*
+*@author Cesar Buelvas
+*@mail cejebuto@gmail.com
+*@date 01/02/2017
+Este  son las configuraciones iniciales para el paginado con ajax *}
+{$Json_file='paginatorAjax.controller.php'}
+{$Page=1}
+{$Size_page=10}
+{$Order=1}
+{$By=1}
+{include file='../template/header.tpl'}
+<div class="panel panel-primary">
+	<div class="panel-heading">
+		<div class="row">
+		    <div class="col-xs-12 col-md-8">
+		    	<h1>{$titulo}</h1>
+		    </div>
+		    <div class="col-xs-6 col-md-4">
+		    	<div style="padding-top:8px">
+		    		<a href="index.php?mod=survey&controlador=Survey&accion=newForm" class="btn btn-success"><i class="fa fa-plus" aria-hidden="true"></i> Nuevo formulario </a>
+		    	</div>
+		    </div>
+		</div>
+	</div>
+	<div class="panel-body">
+		{if $sql_initial|is_string}
+
+		{* incluimos template *}
+		{include '../template/headerPaginator.tpl'}
+
+		{* <div style = 'max-height: 500px; overflow: auto;' > *}
+			<table   class="table table-striped table-condensed table-bordered table-hover ">
+
+				 <thead id = "list_head_data">
+					  <tr> {$o=1}
+					  		<th class="alert alert-warning"><strong>acción</strong></th>
+					  		{foreach name=tituloencuesta from=$tituloencuesta item=titulo}
+					  			{if $o==1}{$cS = '_desc'}{else}{$cS = ''}{/if}
+					  			<th style = "min-width: 40px" id="order_{$o++}" class ="sorting{$cS}" ><strong >{$titulo}</strong></th>
+							{/foreach}
+					  </tr>
+				  </thead>
+
+				<tbody style="overflow-y: auto; " id="listdata" ></tbody>
+
+			</table>
+		{* </div> *}
+		{else}
+			<div class="alert alert-warning">No existen formularios , debe crear uno 		    	<div style="padding-top:8px">
+		    		<a href="index.php?mod=survey&controlador=Survey&accion=newForm" class="btn btn-success"><i class="fa fa-plus" aria-hidden="true"></i> Nuevo formulario </a>
+		    	</div> </div>
+		{/if}
+
+
+		{*Paginación*}
+		<ul id ='pagination' class='pagination'></ul>
+
+		<div id="messaggeresult"></div>
+
+	</div>
+</div>
+{if $dist|is_array}
+	{foreach name=dist from=$dist item=nombre}
+		<script src="{$nombre}"></script>
+	{/foreach}
+{/if}

@@ -1,0 +1,65 @@
+{*
+*@author Cesar Buelvas
+*@mail cejebuto@gmail.com
+*@date 01/02/2017
+*}
+{include file='../template/header.tpl'}
+<div class="panel panel-primary">
+	<div class="panel-heading">
+		<div class="row">
+		    <div class="col-xs-12 col-md-6"><h1>{$titulo}</h1></div>
+		    <div class="col-xs-6 col-md-6">
+				<div align="right" style="padding-top:8px"> 
+					<div class="btn-toolbar" role="toolbar">
+					  <div class="btn-group">
+					    <a href="index.php?mod=Survey&controlador=FieldSurvey&accion=newForm&idProyecto={$smarty.get.id}" class="btn btn-success"><i class="fa fa-plus" aria-hidden="true"></i> Nueva Pregunta</a>
+					  </div>
+					  <div class="btn-group">
+					  	<a href="index.php?mod=survey&controlador=Survey&accion=view&id={$smarty.get.id}" class="btn btn-info"><i class="fa fa-check-square-o" aria-hidden="true"></i> Diligenciar </a>
+					  {*  <a target="_blank" href="public/index.php?estudio={$smarty.get.id}" class="btn btn-success"><i class="fa fa-share" aria-hidden="true"></i> Vista Previa</a> *}
+					  </div>
+						<div class="btn-group">
+					      <a href="index.php?mod=Survey&controlador=Survey&accion=tolist" class="btn btn-warning"><i class="fa fa-arrow-left" aria-hidden="true"></i> Atras </a>
+					  </div>
+					</div>
+				</div>
+		    </div>
+		</div>
+	</div>
+	<div class="panel-body">
+		{if $formularios|is_array}
+			<table class ="table table-hover table-condensed">
+				<thead>
+				<tr>
+					<th class="alert alert-warning"><strong>acción</strong></th>
+					{foreach name=tituloformularios from=$tituloformularios item=subtitulo}
+						<th class="alert alert-warning"><strong>{$subtitulo}</strong></th>	
+					{/foreach}
+				</tr>
+			</thead>
+				{foreach name=formularios item=formulario key=key from=$formularios}
+					<tr>
+					<td>
+						<div class="btn-group">
+						  <button type="button" class="btn btn-default dropdown-toggle" data-toggle="dropdown">
+						    <i class="fa fa-plus-circle" aria-hidden="true"></i> <span class="caret"></span>
+						  </button>
+						 
+						  <ul class="dropdown-menu" role="menu">
+						    <li><a href="index.php?mod=Survey&controlador=FieldSurvey&accion=editForm&id={$formulario.idpk}&idProyecto={$smarty.get.id}"><i class="fa fa-pencil-square-o" aria-hidden="true"></i> Editar Pregunta</a></li>
+						    <li class="divider"></li>
+						    <li class="list-group-item-danger" ><a href="index.php?mod=Survey&controlador=FieldSurvey&accion=delete&id={$formulario.idpk}"><i class="fa fa-trash" aria-hidden="true"></i> Eliminar</a></li>
+						  </ul>
+						</div>
+					</td>
+						{foreach name=tituloformularios from=$tituloformularios item=subtitulo}
+							<td>{$formulario.$subtitulo}</td>	
+						{/foreach}
+					</tr>
+				{/foreach}
+			</table>	
+		{else}
+			<div class="alert alert-warning">{$formularios}</div>
+		{/if}
+	</div>
+</div>

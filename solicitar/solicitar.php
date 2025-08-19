@@ -1,0 +1,551 @@
+<?php
+/**
+ * @author Jairo Losada   <jlosada@gmail.com>
+ * @author Cesar Gonzalez <aurigadl@gmail.com>
+ * @license  GNU AFFERO GENERAL PUBLIC LICENSE
+ * @copyright
+
+ SIIM2 Models are the data definition of SIIM2 Information System
+ Copyright (C) 2013 Infometrika Ltda.
+
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU Affero General Public License as published by
+ the Free Software Foundation, either version 3 of the License, or
+ (at your option) any later version.
+
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU Affero General Public License for more details.
+
+ You should have received a copy of the GNU Affero General Public License
+ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+ */
+
+session_start();
+
+if (!$_SESSION['dependencia']){
+    header ("Location: $ruta_raiz/cerrar_session.php");
+}
+
+define('ADODB_ASSOC_CASE', 1);
+
+$ruta_raiz   = "..";
+$krd         = $_SESSION["krd"];
+$dependencia = $_SESSION["dependencia"];
+$usua_doc    = $_SESSION["usua_doc"];
+$codusuario  = $_SESSION["codusuario"];
+$tip3Nombre  = $_SESSION["tip3Nombre"];
+$tip3desc    = $_SESSION["tip3desc"];
+$tip3img     = $_SESSION["tip3img"];   $verrad = "";
+$lonRadicado = $_SESSION["lonRadicado"] ;
+
+include_once "$ruta_raiz/include/db/ConnectionHandler.php";
+include_once "$ruta_raiz/include/tx/Historico.php";
+
+$db = new ConnectionHandler($ruta_raiz);
+$db->conn->SetFetchMode(ADODB_FETCH_ASSOC);
+
+// incluyo el modulo de historicos
+$hist = new Historico($db);
+
+include "common.php";
+$sFileName = "solicitar.php";
+
+$_SESSION['ses_Exp'] = empty($_GET["numExpediente"])? $_POST["numExpediente"] : $_GET["numExpediente"];
+
+$sAction = get_param("FormAction");
+$sPRESTAMOErr=""; //Mensaje de error
+echo PRESTAMO_action($sAction); //insert, cancel, update
+
+?>
+   <html>
+      <head>
+            <title>..:: Sistema de informaci&oacute;n <?=$entidad_largo?> ::..</title>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+             <?php include_once "../htmlheader.inc.php"; ?>
+      </head>
+      <body class="PageBODY">
+         <table align="center">
+            <tr>
+               <td valign="top"><?php ESTADO_PRESTAMO_show() ?></td>
+            </tr>
+            <tr>
+               <td valign="top"><?php PRESTAMO_show($estadoTx) ?></td>
+            </tr>
+         </table>
+      </body>
+   </html>
+<?php
+
+function verMensaje($nombTx,$fecha)  {
+    global $sPRESTAMOErr;
+    global $usua_nomb;
+    global $depe_nomb;
+    global $db;
+
+    $krd = $_SESSION["krd"];
+    $dependencia = $_SESSION["dependencia"];
+    $usua_doc = $_SESSION["usua_doc"];
+    $codusuario = $_SESSION["codusuario"];
+    $usua_nomb = $_SESSION["usua_nomb"];
+    $depe_nomb = $_SESSION["depe_nomb"];
+    // Modificado Infometrika 14-Julio-2009
+    // Se mantiene la funcion get_param().
+    // $nomRad=$_GET["radicado"];
+    $nomRad=get_param("radicado");
+    $sSQL="select
+        P.PRES_ID as PRESTAMO_ID,
+        P.PRES_OBSER_SOLICITANTE as OBSERVACIONES,
+        P.PRES_DESC as OBSPRESTAMO,
+        P.USUA_LOGIN_ACTU as LOGIN
+        from
+        PRESTAMO P
+        where
+        P.RADI_NUME_RADI=$nomRad and
+        P.pres_solicita_documento = false ";
+    // Execute SQL statement
+    $db->conn->SetFetchMode(ADODB_FETCH_ASSOC);
+    $rs=$db->query($sSQL);
+    //if (!$nomRad) $nomRad=$_POST["radicado"];
+    if(strlen($nomRad)>17) { $nomRad=str_replace(",","<br>",$nomRad); }
+    $sPRESTAMOErr="no presentar";  //para que solo se haga visible esta funcion ?>
+        <table  class="table table-bordered" id=tb_general align="left">
+                <tr>
+                <th colspan="2" ><div class="alert alert-success fade in">
+                    <button class="close" data-dismiss="alert"> × </button>
+                    <i class="fa-fw fa fa-check"></i>
+                    <strong>Accion Realizada</strong>
+                    </div></th>
+                </tr>
+                <tr>
+                <td align="right"  >ACCION REQUERIDA:</td>
+                    <td  width="65%"  class="listado2_no_identa"><?=$nombTx?></td>
+                </tr>
+                <tr>
+                <td align="right"  >RADICADOS INVOLUCRADOS:</td>
+                <td  width="65%"  class="listado2_no_identa"><?=$nomRad?></td>
+            </tr>
+            <tr>
+                <td align="right"  >OBS SOLICITANTE:</td>
+                <td  width="65%"  class="listado2_no_identa"><?=$rs->fields["OBSERVACIONES"]?></td>
+                </tr>
+            <td align="right"  >OBS PESTAMO:</td>
+                <td  width="65%"  class="listado2_no_identa"><?=$rs->fields["OBSPRESTAMO"]?></td>
+                </tr>
+                <tr>
+                <td align="right"  >FECHA:</td>
+                    <td  width="65%"  class="listado2_no_identa"><?=$fecha?></td>
+                </tr>
+                <tr>
+                <td align="right"  >FECHA VENCIMIENTO:</td>
+                    <td  width="65%"  class="listado2_no_identa"><?=$_GET["fechaVencimiento"]?></td>
+                </tr>
+                <tr>
+                <td align="right"  >USUARIO ORIGEN:</td>
+                    <td  width="65%"  class="listado2_no_identa"><?=$usua_nomb?></td>
+                </tr>
+                <tr>
+                <td align="right"  >DEPENDENCIA ORIGEN:</td>
+                    <td  width="65%"  class="listado2_no_identa"><?=$depe_nomb?></td>
+                </tr>
+        </table>
+<?
+}
+
+function PRESTAMO_action($sAction) {
+    global $db;
+    global $hist;
+    global $krd; //usuario actual
+    global $dependencia; //dependencia del usuario actual
+
+    // Modificado Infometrika 14-Julio-2009
+    // Se mantiene la funcion get_param().
+
+    $fldradicado=get_param("radicado");
+    $fldexpediente=$_SESSION['ses_Exp'];
+    $krd = $_SESSION["krd"];
+    $dependencia = $_SESSION["dependencia"];
+
+    if ($sAction=="cancelar") {
+        echo ".."; // dejar esto para que el navegador deje hacer el submit
+        echo "<form name=Atras action='../verradicado.php?&verrad=$fldradicado' method=post class='smart-form'> </form>";
+        echo "<script>document.Atras.submit();</script>";
+
+
+        // Registro de una nueva solicitud
+    }elseif ($sAction=="insert") {
+        $fldPRES_REQUERIMIENTO = get_param("s_PRES_REQUERIMIENTO");
+        $fldPRES_OBSER_SOLICITANTE = get_param("s_PRES_OBSER_SOLICITANTE");
+        //Si selecciono Expedeinte se asignará el valor al campo en la tabla prestamos
+        if ($fldPRES_REQUERIMIENTO == 4) {
+            $fldexpedienteI=$_SESSION['ses_Exp'];
+        } else {
+            $fldexpedienteI='';
+        }
+        $fldPRES_FECH_PEDI = $db->conn->OffsetDate(0,$db->conn->sysTimeStamp);
+        $fldPRES_DEPE_ARCH= intval(substr($fldradicado,4,$digitosDependencia));
+
+        $query="SELECT UBIC_DEPE_ARCH FROM UBICACION_FISICA WHERE UBIC_DEPE_RADI=".$fldPRES_DEPE_ARCH;
+        $db->conn->SetFetchMode(ADODB_FETCH_ASSOC);
+        $rs = $db->conn->query($query);
+        if(!$rs->EOF){
+            $fldPRES_DEPE_ARCH = $rs->fields['UBIC_DEPE_ARCH'];
+        }
+        $sec=$db->conn->nextId('SEC_PRESTAMO');
+
+        $isqlFind = " Select
+                        count(1) as COUNT_DATA
+                      from
+                        prestamo_solicitud
+                      where
+                        radi_nume_radi = $fldradicado
+                        and usua_login_actu = '$krd'
+                        and pres_sol_estado = 1
+                    ";
+
+        $rsx = $db->conn->query( $isqlFind );
+
+        if(!$rsx->EOF and $rsx->fields['COUNT_DATA'] == 0){
+            $sSQL = "insert into prestamo_solicitud(
+                  pres_sol_id,
+                  radi_nume_radi,
+                  usua_login_actu,
+                  depe_codi,
+                  pres_sol_fech_pedi,
+                  pres_sol_depe_arch,
+                  pres_sol_estado,
+                  pres_sol_requerimiento,
+                  pres_sol_desc,
+                  sgd_exp_numero)
+                  values (".
+                  tosql($sec,"Number")."," .
+                  tosql($fldradicado,"Text")."," .
+                  tosql($krd,"Text")."," .
+                  tosql($dependencia,"Number")."," .
+                  $fldPRES_FECH_PEDI."," .
+                  tosql($dependencia,"Number").",
+                  1," .
+                  tosql($fldPRES_REQUERIMIENTO,"Number").",".
+                  tosql($fldPRES_OBSER_SOLICITANTE,"Text")."," .
+                  tosql($fldexpediente,"Text").
+            ")";
+
+            // Execute SQL statement
+            if($db->conn->query($sSQL)) {
+                $codTx="111";
+                $arrRadicados[] = $fldradicado;
+                $hist->insertarHistorico($arrRadicados,
+                    $dependencia,
+                    $_SESSION["codusuario"],
+                    0 ,
+                    0,
+                    $fldPRES_OBSER_SOLICITANTE,
+                    $codTx);
+                return "<div class='alert alert-success' role='alert'>Se realizo el registro</div>";
+            } else {
+                return "<div class='alert alert-danger' role='alert'>No se pudo realizar el registro</div>";
+            }
+        }
+
+    }
+
+    // Cancelacion, prestamo o devolucion de un documento
+    elseif ($sAction=="prestamo" || $sAction=="prestamoIndefinido" || $sAction=="delete" || $sAction=="devolucion") {
+        $fldPRES_FECH=$db->conn->OffsetDate(0,$db->conn->sysTimeStamp);
+        $fldPRES_ID=get_param("s_PRES_ID");
+        $sfldPRES_ID=str_replace("'","","".tosql($fldPRES_ID,"Text"));  // identifiador de los registros
+        $estadoOld="=1";
+
+        if($sAction=="prestamoIndefinido" || $sAction=="prestamo"){
+            $fldDESC=tosql(get_param("observa"),"Text");
+            $setFecha="PRES_FECH_PRES=".$fldPRES_FECH.", PRES_DESC=".$fldDESC.", USUA_LOGIN_PRES='".$krd."' ";
+            $nombTx="Prestar Documento";
+            $codTx="67";
+            if($sAction=="prestamoIndefinido"){
+                $estadoNew=5;
+                $titError="El registro del pr&eacute;stamo indefinido no pudo ser realizado";
+            }
+            else{
+                $estadoNew=2;
+                $fechaVencimiento=$_GET["fechaVencimiento"];
+                $sqlFechaVenc=$db->conn->DBDate($fechaVencimiento);
+                $setFecha.=",PRES_FECH_VENC=".$sqlFechaVenc." ";
+                $titError="El registro del pr&eacute;stamo no pudo ser realizado";
+            }
+        }elseif($sAction=="delete") {
+            $estadoNew=4;
+            $setFecha="PRES_FECH_CANC=".$fldPRES_FECH.", USUA_LOGIN_CANC='".$krd."'";
+            $nombTx="Cancelar Solicitud de Pr&eacute;stamo";
+            $codTx="69";
+
+        }elseif($sAction=="devolucion") {
+            $estadoNew=3;
+            // Modificado Infometrika 14-Julio-2009
+            // Se mantiene la funcion get_param().
+            //$fldDESC=tosql($_GET["observa"],"Text");
+            $fldDESC=tosql(get_param("observa"),"Text");
+            $setFecha="PRES_FECH_DEVO=".$fldPRES_FECH.", DEV_DESC=".$fldDESC.", USUA_LOGIN_RX='".$krd."' ";
+            $nombTx="Devolver Documento";
+            $codTx="68";
+            $titError="El registro de la devolucion no pudo ser realizado";
+            $estadoOld="in (2,5)";
+        }
+        $fecha=date("d-m-Y  h:i A");
+        $sSQL = "update PRESTAMO set ".$setFecha.",PRES_ESTADO=".$estadoNew."
+            where PRES_ID in (".$sfldPRES_ID.") and PRES_ESTADO ".$estadoOld;
+        if($db->conn->query($sSQL)){
+            $arrRadicados[] = $fldradicado;
+            //$db->conn->debug = true;
+            if($sAction=="prestamoIndefinido" || $sAction=="prestamo"){
+                $rsH=$db->conn->query("SELECT u.usua_codi, u.depe_codi FROM PRESTAMO p inner join USUARIO u ON p.usua_login_actu= u.usua_login where PRES_ID in (".$sfldPRES_ID.")");
+                if($rsH->fields)
+                    $hist->insertarHistorico($arrRadicados,  $dependencia , $_SESSION["codusuario"], $rsH->fields['DEPE_CODI'] , $rsH->fields['USUA_CODI'], $nombTx, $codTx);
+                else
+                    $hist->insertarHistorico($arrRadicados,  $dependencia , $_SESSION["codusuario"], 0 , 0, $nombTx, $codTx);
+
+            }else
+                $hist->insertarHistorico($arrRadicados,  $dependencia , $_SESSION["codusuario"], 0 , 0, $nombTx, $codTx);
+            verMensaje($nombTx,$fecha);
+
+        }
+        else{ echo "<script> alert(".$titError."); </script>"; 	}
+    }
+} global $db;
+
+function ESTADO_PRESTAMO_show() {
+    global $db;
+    global $sFileName;
+    global $sPRESTAMOErr;
+    // Modificado Infometrika 14-Julio-2009
+    // Se mantiene la funcion get_param().
+    //$fldradicado=$_GET["radicado"];
+    $fldradicado=get_param("radicado");
+    $fldexpediente=$_SESSION['ses_Exp'];
+    $krd = $_SESSION["krd"];
+    $dependencia = $_SESSION["dependencia"];
+    // Modificado Infometrika 14-Julio-2009
+    // Esta operacion se realiza en el script solicitar/common.php, funcion get_param().
+   /*
+   $fldradicado=$_GET["radicado"];
+    IF(!$fldradicado) $fldradicado=$_POST["radicado"];
+    */
+    include_once("../include/query/busqueda/busquedaPiloto1.php");
+    if ($sPRESTAMOErr=="") {
+        // Build SQL statement
+        $sqlPRES_FECH_PEDI=$db->conn->SQLDate("Y-m-d H:i A","r.PRES_SOL_FECH_PEDI");
+        $sqlPRES_FECH_CANC=$db->conn->SQLDate("Y-m-d H:i A","r.PRES_SOL_FECH_CANC");
+        $sqlPRES_FECH_DEVO=$db->conn->SQLDate("Y-m-d H:i A","r.PRES_SOL_FECH_DEVO");
+        $sqlPRES_FECH_PRES=$db->conn->SQLDate("Y-m-d H:i A","r.PRES_SOL_FECH_PRES");
+        $sqlPRES_FECH_VENC=$db->conn->SQLDate("Y-m-d H:i A","r.PRES_SOL_FECH_VENC");
+        $sSQL="select
+            r.PRES_SOL_ID as PRESTAMO_ID,
+            $radi_nume_radi as RADICADO,
+            r.sgd_exp_numero as EXPEDIENTE,
+            r.PRES_SOL_DESC as OBSPRESTAMO,
+            r.USUA_LOGIN_ACTU as LOGIN,
+            D.DEPE_NOMB as DEPENDENCIA,".
+            $sqlPRES_FECH_PEDI." as F_SOLICITUD,".
+            $sqlPRES_FECH_VENC." as F_VENCIMIENTO,".
+            $sqlPRES_FECH_CANC." as F_CANCELACION,".
+            $sqlPRES_FECH_PRES." as F_PRESTAMO,".
+            $sqlPRES_FECH_DEVO." as F_DEVOLUCION,
+            G.PARAM_VALOR as REQUERIMIENTO,
+            E.PARAM_VALOR as ESTADO,
+            r.PRES_SOL_ESTADO as ID_ESTADO
+            from
+            PRESTAMO_SOLICITUD r, DEPENDENCIA D, SGD_PARAMETRO E, SGD_PARAMETRO G
+            where
+            r.RADI_NUME_RADI=$fldradicado and
+            D.DEPE_CODI=R.DEPE_CODI and
+            E.PARAM_NOMB='PRESTAMO_ESTADO' and
+            E.PARAM_CODI=R.PRES_SOL_ESTADO and
+            G.PARAM_NOMB='PRESTAMO_ESTADO' and
+            G.PARAM_CODI=r.PRES_SOL_REQUERIMIENTO";
+        // Execute SQL statement
+        $db->conn->SetFetchMode(ADODB_FETCH_ASSOC);
+        $rs=$db->query($sSQL);
+        // Process empty recordset
+        if($rs && !$rs->EOF) { ?>
+        <script>
+            /*Adecua el formulario para que se cancele la solicitud*/
+            function cancelar(i) {
+                document.Prestados.FormAction.value="delete";
+                document.Prestados.s_PRES_ID.value=i;
+                document.Prestados.submit();
+            }
+        </script>
+                  <form method="POST" action="<?=$sFileName ?>" name="Prestados" class='smart-form'>
+                     <input type="hidden"  value='<?=$krd?>' name="krd">
+                     <input type="hidden" value="cancelar" name="FormAction">
+                     <input type="hidden" value="" name="s_PRES_ID">
+                     <input type="hidden" value="<?=$fldradicado?>" name="radicado">
+                     <table class='table table-bordered'>
+                        <tr>
+                           <td  colspan="16">Estado de Reservas <font class="menu_princ"><?=$fldradicado?></font></td>
+                        </tr>
+                        <tr  align="center" valign="middle">
+                           <th><a href=''><font >Radicado</font></a></th>
+                           <th><a href=''><font >Expediente</font></a></th>
+                           <th><a href=''><font >Login</font></a></th>
+                           <th><a href=''><font >Dependencia</font></a></th>
+                           <th><a href=''><font >Fecha<br>Solicitud</font></a></th>
+                           <th><a href=''><font >Fecha<br>Vencimiento</font></a></th>
+                           <th><a href=''><font >Requerimiento</font></a></th>
+                           <th><a href=''><font >Observaciones</font></a></th>
+                           <th><a href=''><font >Estado</font></a></th>
+                        </tr>
+<?
+            $iCounter = 0;
+
+        while($rs && !$rs->EOF) {
+            $iCounter++;
+            // Create field variables based on database fields
+            $fldPRES_ID=       $rs->fields["PRESTAMO_ID"];
+            $fldRADICADO=      $rs->fields["RADICADO"];
+            $fldEXPEDIENTE=    $rs->fields["EXPEDIENTE"];
+            $fldLOGIN=         $rs->fields["LOGIN"];
+            $fldDEPENDENCIA=   $rs->fields["DEPENDENCIA"];
+            $fldPRES_FECH_PEDI=$rs->fields["F_SOLICITUD"];
+            $fldPRES_FECH_VENC=$rs->fields["F_VENCIMIENTO"];
+            $fldPRES_FECH_CANC=$rs->fields["F_CANCELACION"];
+            $fldPRES_FECH_PRES=$rs->fields["F_PRESTAMO"];
+            $fldPRES_FECH_DEV= $rs->fields["F_DEVOLUCION"];
+            $fldPRES_REQUERIMIENTO=$rs->fields["REQUERIMIENTO"];
+            $fldPRES_OBSER_SOLICITANTE=$rs->fields["OBSERVACIONES"];
+            $fldPRES_OBSER_PRESTAMO=$rs->fields["OBSPRESTAMO"];
+            $fldPRES_ESTADO=   $rs->fields["ESTADO"];
+            $fldID_ESTADO=     $rs->fields["ID_ESTADO"];
+            $accion="";
+            if (strcasecmp($krd,$fldLOGIN)==0 && $fldID_ESTADO==1) {
+                $accion="<a href=\"javascript: cancelar($fldPRES_ID); \">Cancelar Solicitud</a>";
+            }
+            $rs->MoveNext();
+            // Indica el estilo de la fila
+            if($iCounter%2==0){ $tipoListado="class=\"listado2\""; }
+            else              { $tipoListado="class=\"listado1\""; }
+            // HTML prestamo show begin	  ?>
+                        <tr <? echo $tipoListado; ?> align="center">
+                           <td class="leidos"><?= tohtml($fldRADICADO); ?></td>
+                           <td class="leidos"><?= tohtml($fldEXPEDIENTE); ?></td>
+                           <td class="leidos"><?= tohtml($fldLOGIN); ?></td>
+                           <td class="leidos"><?= tohtml($fldDEPENDENCIA); ?></td>
+                           <td class="leidos"><?= tohtml($fldPRES_FECH_PEDI); ?></td>
+                           <td class="leidos"><?= tohtml($fldPRES_FECH_VENC); ?></td>
+                           <td class="leidos"><?= tohtml($fldPRES_REQUERIMIENTO); ?></td>
+                           <td class="leidos"><?= tohtml($fldPRES_OBSER_PRESTAMO); ?></td>
+                           <td class="leidos"><?= tohtml($fldPRES_ESTADO); ?></td>
+                        </tr>
+<?       } ?>
+                        <tr  align="center">
+
+                           <td  colspan="16" align="center"><footer><input type="submit" class='btn btn-default' value="Regresar">
+                           </footer>
+                           </td>
+                        </tr>
+                     </table>
+                     <br>
+                  </form>
+<?    }
+    }
+}
+
+
+function PRESTAMO_show() {
+    global $db;
+    global $sFileName;
+    global $sPRESTAMOErr;
+
+    $fldradicado=get_param("radicado");
+    $fldexpediente=$_SESSION['ses_Exp'];
+    $krd = $_SESSION["krd"];
+    $dependencia = $_SESSION["dependencia"];
+
+    $sFormTitle=" Solicitar Documento ";
+
+    $historicos=999;
+
+        // SQL que verifica la existencia de anexos para el radicado
+        $sSQL1 = "select
+            R.RADI_DESC_ANEX as ANEXO,
+            R.RADI_DEPE_ACTU as DEPE_RADICADO,
+            U.USUA_LOGIN as USUARIO_RADICADO,
+            R.DEPE_CODI as DEPE_CODI_RADICADO
+            from
+            RADICADO R,
+            USUARIO U
+            where
+            R.RADI_NUME_RADI=$fldradicado and
+            U.USUA_CODI=R.RADI_USUA_ACTU and
+            U.DEPE_CODI=R.RADI_DEPE_ACTU";
+
+        $rs1 = $db->conn->query($sSQL1);
+        // Inicializacion de la variable que indica si el usuario puede o no hacer solicitudes
+        if(!$rs1->EOF) {
+            $fldANEXO=$rs1->fields["ANEXO"]; //campo que indica la existencia de anexos para el radicado
+            $fldUSUARIO_RADICADO=$rs1->fields["USUARIO_RADICADO"];
+            $fldDEPE_RADICADO=$rs1->fields["DEPE_RADICADO"];
+            $fldDEPE_CODI_RADICADO=$rs1->fields["DEPE_CODI_RADICADO"];
+            if ($fldDEPE_RADICADO!=$historicos && $fldUSUARIO_RADICADO!=$krd) {
+                $sPRESTAMOErr=" solo puede ser solicitado y prestado al usuario $fldUSUARIO_RADICADO";
+            }
+        }
+
+?>
+            <script>
+            /*Adecua el formulario para que la pagina regrese a la anterior*/
+            function regresar() {
+                document.Prestamo.FormAction.value="cancelar";
+                document.Prestamo.submit();
+            }
+            </script>
+               <form method="POST" action="<?=$sFileName ?>" name="Prestamo" class=smart-form>
+                  <input type="hidden" value="insert" name="FormAction">
+                  <input type="hidden" value="<?=$dependencia?>" name="dependencia">
+                  <input type="hidden" value="<?=$_SESSION['ses_Exp']?>" name="numExpediente">
+                  <input type="hidden" name="radicado" value="<?= tohtml($fldradicado) ?>">
+                  <table class='table table-bordered' align="center">
+                     <tr>
+                        <th  colspan="2"><center><?=$sFormTitle?></center></th>
+                     </tr>
+                     <tr>
+                        <td class='titulos2' width="100">Radicado</td>
+                        <td class='listado2' width="350"><?=$fldradicado?></td>
+                     </tr>
+                     <tr>
+                        <td class='titulos2'>Login</td>
+                        <td class='listado2'><?=$krd?></td>
+                     </tr>
+                     <tr>
+                        <td class='titulos2'>Dependencia</td>
+                        <td class='listado2'><?=$dependencia?></td>
+                     </tr>
+                     <tr>
+                        <td class='titulos2'>Fecha Pedido</td>
+                        <td class='listado2'><?=Date("d-m-Y")?></td>
+                    </tr>
+                    <tr>
+                        <td class='titulos2'>Accion</td>
+                        <td class='listado2'>Solicitar</td>
+                     </tr>
+                     <tr>
+                        <td class='titulos2'>Expediente</td>
+                        <td class="listado5">
+                          <?=$_SESSION['ses_Exp']?>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td class='titulos2'>Observaciones</td>
+                        <td class="listado5">
+                          <textarea name="s_PRES_OBSER_SOLICITANTE" placeholder="Tomo 1,3,5" id="s_PRES_OBSER_SOLICITANTE" cols="45" rows="6" maxlength="199"></textarea>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td colspan=2><footer><input type="submit" class="btn btn-primary" value="Solicitar" align=left>&nbsp;&nbsp;
+                                             <input type="submit" class='btn btn-default' value="Regresar" onClick="javascript: regresar();"></footer></td>
+                     </tr>
+                  </table>
+               </form>
+<?
+    }

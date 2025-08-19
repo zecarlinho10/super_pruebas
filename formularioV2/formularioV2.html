@@ -1,0 +1,1366 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>..:: SUPERTRANSPORTE Curaduria Social ::..</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.rawgit.com/enyo/dropzone/master/dist/dropzone.css">
+  <script src="https://cdn.rawgit.com/enyo/dropzone/master/dist/dropzone.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/1000hz-bootstrap-validator/0.11.5/validator.min.js"></script>
+  <script type="text/javascript" src="js/bootbox.min.js"></script>
+  <script type="text/javascript" src="js/bootbox.locales.min.js"></script>
+  <link rel="stylesheet" href="./assets/css/formulario_base.css">
+  <link rel="stylesheet" href="./assets/css/formulario_apoyo.css">
+</head>
+
+<body>
+<div class="container">
+  <!-- Trigger the modal with a button -->
+
+  <!-- Modal -->
+  <div class="modal fade" id="modalTerminos" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <h4 class="modal-title"><b>Política de Términos, Datos Personales y Condiciones de Uso</b></h4>
+        </div>
+        <div class="modal-body">
+          <p>En los términos de la Ley 1581 de 2012, manifiesto expresamente que autorizo, de manera libre, previa y
+voluntaria, a la Superintendencia de Transporte a dar el tratamiento de los datos suministrados por mí a través de
+este formulario, de conformidad con lo establecido en la POLÍTICA DE DATOS PERSONALES de la Superintendencia de Transporte. Vigente a partir del 18 de febrero de 2020..</p>
+	</div>
+
+       <div class="modal-header">
+          <h4 class="modal-title"><b>Autorización de notificación electrónica.</b></h4>
+        </div>
+        <div class="modal-body">
+	  <p>En los términos del artículo 56 de la Ley 1437 de 2011 por medio de la aceptación del presente 
+             documento autorizo a la Superintendencia de Transporte para realizar la notificación electrónica de
+             todos las comunicaciones y Actos Administrativos proferidos al correo suministrado en el presente formato.</p>
+        </div>
+
+        <div class="modal-footer">
+	  <button type="button" class="btn btn-default" data-dismiss="modal">Acepto</button>
+          <button type="button" class="btn btn-default" onclick="window.location='http://www.supertrasporte.gov.co'">No Acepto</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  
+</div>
+
+<div class="container">
+  <!-- Trigger the modal with a button -->
+
+  <!-- Modal -->
+  <div class="modal fade" id="modalVIdeo" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <h4 class="modal-title"><b>Video</b></h4>
+        </div>
+        <div class="modal-body">
+          <p>video</p>
+  </div>
+
+       <div class="modal-header">
+          <h4 class="modal-title"><b>Video tipos de pqr.</b></h4>
+        </div>
+        <div class="modal-body">
+    <p>Acepta haber visto el video y entendido la importancia de las pqrs</p>
+        </div>
+
+        <div class="modal-footer">
+    <button type="button" class="btn btn-default" data-dismiss="modal">Acepto</button>
+          <button type="button" class="btn btn-default" onclick="window.location='http://www.supertrasporte.gov.co'">No Acepto</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+    <div >
+       <div class="row">
+          <div class='col-sm-12 col-md-4  hidden-xs hidden-sm'>
+<!--          <div class='helper_data my-fixed-item'>-->
+<div class='fixed col-sm-12 col-md-4  '>
+<div class='helper_data'>
+    <h2></h2>
+
+    <img class="imagen_form" id="imagenTab" src="" class='img-responsive'>   
+
+<h4>
+	<p>
+      <br><br>
+	</p></h4>
+    https://www.youtube.com/watch?v=IrNdM_VlvGk
+	<!--<img class="logo" src="../img/logo_SUPERTRANSPORTE.png" class='img-responsive'>-->
+  <iframe width="560" height="315" src="https://www.youtube.com/watch?v=IrNdM_VlvGk" frameborder="0" allowfullscreen></iframe>
+
+	  </div>
+</div>
+         </div>
+	<div class='col-sm-12 col-md-8  body-data'>
+    <div class="alert alert-danger alert-dismissible" id="alertError" style="display:none;">
+      <button type="button" class="close" data-dismiss="alert">&times;</button>
+      <strong>No se puede enviar solicitud, faltan estos campos:</strong><br>
+
+      <div>
+        <ol id="mensaje_validacion"></ol>
+      </div>
+    </div>
+
+    <form id="form-pqrs" class="form"  data-toggle="validator" name="formPqrs" method="POST" enctype="multipart/form-data" action="#">
+      <input type="hidden" name="pestanaPost" value="tabTema" >
+            <ul class="nav nav-tabs" id="pestanas">
+                <li class="active" >
+          <a href="#tab1" data-toggle="tab" ><span class="green">&nbsp;1&nbsp;</span><br>Datos personales<br>&nbsp;</a>
+	</li>
+	
+   <!--
+                <li id="frmPestanas" class="" >
+          <a href="#tab2" data-toggle="tab" ><span class="green">2</span> Tipo Solicitud</a>
+	</li>
+   -->
+   
+                <li>
+          <a href="#tab2" data-toggle="tab" ><span class="green">&nbsp;2&nbsp;</span><br> Información<br> adicional</a>
+        </li>
+        <li>
+<a href="#tab3" data-toggle="tab" ><span class="green">&nbsp;3&nbsp;</span><br>Documentos<br> anexos a la solicitud</a>
+        </li>
+            </ul>
+<section id="plans">
+  <div class="description">
+  <h2>FORMULARIO <strong></strong></h2>
+  </div>
+ </section>
+      <div class="tab-content" id="logFin">
+	<div class="tab-pane active" id="tab1">
+	
+          <script language="javascript" type="text/javascript" src="js/jquery.js"></script>
+<script language="javascript" type="text/javascript" src="js/popup.js"></script>
+<link href="css/popup.css" rel="stylesheet" type="text/css" />
+<style>
+#pop {
+   z-index:12;
+   position:absolute;
+   border: 1px solid #333333;
+   text-align:center;
+   background:#ffffff;
+}
+#cerrar {
+   float:right;
+   margin-right:5px;
+   cursor:pointer;
+   font:Verdana, Arial, Helvetica, sans-serif;
+   font-size:12px;
+   font-weight:bold;
+   color:#000000;
+   background-color:#ffffff;
+   width:12px;
+   position:relative;
+   margin-top:-1px;
+   text-align:center;
+}
+
+</style>
+
+<script language="javascript" type="text/javascript">
+
+
+function checkAir_ultra(){
+  
+  var anonimo = document.getElementById('air_ultra');
+  
+  if(anonimo.value==1){
+    $("#viajes").show();
+    //document.getElementById("aerolinea").setAttribute('required', '');
+    //document.getElementById("reserva").setAttribute('required', '');
+    //document.getElementById("relacion").setAttribute('required', '');
+  }else{
+    $("#viajes").hide();
+    //document.getElementById("aerolinea").removeAttribute('required');
+    //document.getElementById("reserva").removeAttribute('required');
+    //document.getElementById("relacion").removeAttribute('required');
+  }
+}
+
+</script>
+
+<fieldset class='tarjeta'>
+
+  <div class="form-group">
+    <div class="col-md-12">
+      <label class="control-label" id="title_Anonimo" for="anonimo">
+        ¿Desea que su petición sea anónima?
+      </label>
+
+      <select id="chkAnonimo" name="anonimo" tabindex="2"
+        class="form-control field select maximun" style="width: 250px;" >
+                <option value=0 selected>No</option>
+                <option value=1 >Sí</option>
+      </select>
+    </div>
+  </div> 
+    <input type="hidden" value="0" id="chkAnonimo" name="anonimo" >
+  <div  class="form-group div_infAnonimo" style="display:none">
+    <div class="col-md-6">
+      <div class="alert alert-warning" role="alert">
+        Su solicitud sera anónima.  Si usted opta por presentar su comunicación en forma anónima,
+        no será posible que reciba de manera directa respuesta por parte de Superintendencia de Transporte.
+        Si desea podr&aacute; indicar un correo electr&oacute;nico para enviar respuesta.
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class='form-group '>
+    <div class="col-md-6">
+      <div>
+        <label class="control-label" id="lbl_mediorespuesta"
+          for="campo_mediorespuesta">Seleccione un medio para respuesta <font color="#FF0000">*</font>
+        </label>
+      </div>
+<!--  -->
+      <select id="campo_mediorespuesta" name="mediorespuesta" data-error="Debe seleccionar un tipo de respuesta."
+        class="form-control field select maximun"  required tabindex="16">
+      </select>
+
+      <span class="glyphicon form-control-feedback" aria-hidden="true"></span>
+      <div class="help-block with-errors" ></div>
+    </div>
+  </div>
+
+  <div class='form-group  div_infPersonal' id="div_infPersonal" >
+    <div class="col-md-6">
+      <div>
+        <label class="control-label" id="title_tipoDocumento"
+          for="tipoDocumento">Titular del trámite <font color="#FF0000">*</font>
+        </label>
+      </div>
+
+      <select name="tipoRem" id="tipoRem" data-error="Debe seleccionar un tipo de solicitante."
+        class="form-control field select maximun"   tabindex="3" required>
+                <!-- <option value="1"   >Solicitante y apoderado</option>    -->
+                <option value="1"   >Solicitante</option>
+                        <option value="3"   >Apoderado</option>
+        
+      </select>
+
+      <span class="glyphicon form-control-feedback" aria-hidden="true"></span>
+      <div class="help-block with-errors" ></div>
+    </div>
+  </div>
+<div class='form-group  ' id="infPersona">
+<div class='form-group  div_infPersonal' id="div_infPersonal" >
+    <div class="col-md-6">
+      <div>
+        <label class="control-label" id="title_tipoDocumento"
+          for="tipoDocumento">Tipo de identificaci&oacute;n <font color="#FF0000">*</font>
+        </label>
+      </div>
+
+      <select id="tipoDocumento" name="tipoDocumento" data-error="Debe seleccionar un tipo de identificación."
+        class="form-control field select maximun"   tabindex="3" required>
+
+                <option value="0"  selected >Seleccione</option>
+                <option value="1"   >CC</option>
+                        <option value="5"   >NIT</option>
+                <option value="3"   >CE</option>
+                <option value="2"   >TI</option>
+                <option value="6"   >RC</option>
+                <option value="4"   >PAS</option>
+                <option value="7"   >MSI</option>        
+      </select>
+
+      <span class="glyphicon form-control-feedback" aria-hidden="true"></span>
+      <div class="help-block with-errors" ></div>
+    </div>
+  </div>
+
+  <div class='form-group div_infPersonal' id="div_infPersonal">
+    <div class="col-md-6">
+      <div>
+        <label class="control-label" id="lbl_numid"
+          for="campo_numid" required>N&uacute;mero de identificaci&oacute;n <font color="#FF0000">*</font>
+        </label>
+      </div>
+
+      <input id="campo_numid" name="numid" type="number" class="form-control"
+        value="" min="1" max="999999999999" tabindex="4"
+        required data-error="Documento es Requerido, La longitud maxima es de 10 caracteres" />
+
+      <span class="glyphicon form-control-feedback" aria-hidden="true"></span>
+      <div class="help-block with-errors" ></div>
+    </div>
+  </div>
+
+  <div class='form-group  div_infPersonal' id="div_infPersonal">
+    <div class="col-md-6">
+      <div>
+        <label class="control-label" id="title_Nombre" for="valNombreRemitente">
+          Nombres <font color="#FF0000">*</font>
+        </label>
+      </div>
+
+      <input id="nombre_remitente" name="nombre_remitente" type="text"
+    class="form-control"  tabindex="5" value=""
+        data-toggle="popover" data-trigger="focus" title="Dismissible popover" data-content="And here's some amazing content. It's very engaging. Right?"
+ required />
+
+      <span class="glyphicon form-control-feedback" aria-hidden="true"></span>
+      <div class="help-block with-errors" ></div>
+    </div>
+  </div>
+
+    <div class='form-group  div_infPersonal div_apellidos' id="div_infPersonal">
+        <div class="col-md-6">
+            <label for="campo_apellido" class="control-label">
+        Primer apellido <font color="#FF0000">*</font>
+            </label>
+
+            <div>
+                <input id="apellidos_remitente" name="apellidos_remitente" type="text"
+              class="form-control" value="" size="30" tabindex="6"  required/>
+
+        <span class="glyphicon form-control-feedback" aria-hidden="true"></span>
+        <div class="help-block with-errors" ></div>
+            </div>
+        </div>
+    </div>
+
+        <div class='form-group  div_infPersonal div_apellidos' id="div_infPersonal">
+                <div class="col-md-6">
+                        <label for="campo_apellido2" class="control-label">
+        Segundo apellido <font color="#FF0000"></font>
+                        </label>
+
+                        <div>
+                                <input id="apellido2_remitente" name="apellido2_remitente" type="text"
+                      class="form-control" value="" size="30" tabindex="6"  />
+
+        <span class="glyphicon form-control-feedback" aria-hidden="true"></span>
+        <div class="help-block with-errors" ></div>
+                        </div>
+                </div>
+        </div>
+
+
+  <div class='form-group div_infEmail'>
+    <div class="col-sm-12 col-md-6">
+      <label class="control-label" id="lbl_email" for="campo_email">
+        E-mail
+      </label>
+
+      <div>
+        <input id="campo_email" name="email" type="email" placeholder="usuario@empresa"
+          class="form-control"  maxlength="50" tabindex="7" value=""
+          data-error="Email es Invalido." data-success="long success that results in various lines" class="active">
+
+        <div class="help-block with-errors" ></div>
+      </div>
+    </div>
+  </div>
+
+  <div class='form-group div_infEmailVerifica'>
+    <div class="col-md-6">
+      <label class="control-label" id="lbl_email_verifica" for="campo_email_verifica">
+        Confirme E-mail
+      </label>
+
+      <div>
+      <input id="campo_email_verifica" name="email_verifica" type="email" placeholder="usuario@empresa"
+        class="form-control"   maxlength="50" tabindex="8" value=""
+        data-match-error="Email no es el mismo." data-match="#campo_email"
+        data-success="long success that results in various lines" class="active">
+
+      <div class="help-block with-errors" ></div>
+      </div>
+    </div>
+  </div>
+
+  <div class='form-group  div_infPersonal div_infDireccion' id="div_infPersonal">
+
+    <div class="col-md-6">
+  <div id="pop">
+   <div id="cerrar">X</div>
+   <table class="table" >
+<tr><td>
+<select id="ord1" nombre="ord1" >
+  <option value="Cll">Calle </option>
+  <option value="Cra">Carrera </option>
+  <option value="Av">Avenida </option>
+  <option value="Dg">Diagonal </option>
+  <option value="Tv">Transversal </option>
+</select></td>
+<td>
+<input type="text" name="dirNumero1" id="dirNumero1"  width="28" size="3" value="">
+</td>
+<td>#</td>
+<td><input type="text" name="dirNumero2" id="dirNumero2" width="20" size="3"  value="" ></td>
+<td>
+<select id="ord4" nombre="ord4" >
+  <option value=" "> </option>
+  <option value="Bis">Bis </option>
+</select>
+</td>
+<td> - </td>
+<td><input type="text" name="dirNumero3" id="dirNumero3" width="20" size="3" value=""></td>
+<td>
+<select id="ord2" nombre="ord2" >
+  <option value=" "> </option>
+  <option value="Sur">Sur </option>
+  <option value="E">Este </option>
+  <option value="Sur Este"> Norte</option>
+  <option value="Sur Este"> Sur Este</option>
+  <option value="Sur Este"> Occ</option>
+</select></td>
+</tr>
+<tr><td colspan=7>
+		<span>Inf. Adicional</span>
+	<input type="text" name="dirAdicional" id="dirAdicional"  width="180" size="40" value="">
+<td></tr>
+</table>
+<script>
+
+
+</script>
+   <div id="cerrar2">Aceptar</div>
+   </div>
+      <label class="control-label" id="lbl_direccion" for="campo_direccion">
+        Direcci&oacute;n
+      </label>
+
+      <div>
+
+
+        <input id="campo_direccion" name="direccion" type="text"
+        class="form-control" value="" maxlength="150" tabindex="9" />
+      </div>
+      <div class="help-block with-errors" ></div>
+    </div>
+  </div>
+
+  <div class='form-group  div_infPersonal' id="div_infPersonal">
+    <div class="col-md-6">
+      <label class="control-label" id="lbl_telefono" for="campo_telefono">
+        Tel&eacute;fono fijo
+      </label>
+
+      <div>
+        <input id="campo_telefono" name="telefono" type="number"  class="form-control"
+        value="" maxlength="50" tabindex="10"    />
+      </div>
+    </div>
+  </div>
+
+  <div class='form-group  div_infPersonal' id="div_infPersonal">
+    <div class="col-md-6">
+      <label class="control-label" id="lbl_telefono_movil" for="campo_telefono_movil">
+        Tel&eacute;fono m&oacute;vil
+      </label>
+
+      <div>
+        <input id="campo_telefono_movil" name="telefono_movil" type="number"  class="form-control"
+          value="" maxlength="50" tabindex="11"  />
+      </div>
+      <div class="help-block with-errors" ></div>
+    </div>
+  </div>
+  <!--
+  <div class="form-group  div_infPersonal text-center"   id="div_infPersonal" >
+    <div class="col-md-4">
+      <label class="form-check-label" id="lbl_esExtranjero" for="label">
+        Residente en el extranjero:
+      </label>
+
+      <div>
+      <span> </span>
+    <input type="checkbox" class="form-check-input" tabindex="12" name="esExtranjero" value="1">
+        <div class="help-block with-errors" ></div>
+      </div>
+    </div>
+  </div>
+-->
+  <div class="form-group div_infDivipola  div_infPersonal"   id="folPais" >
+    <div class="col-md-6">
+      <label class="control-label" id="lbl_pais" for="label">
+        Pais <font color="#FF0000">*</font>
+      </label>
+
+      <div>
+        <select name="idPais" class='form-control field select maximun' id='selectPais' name='idPais' tabindex='11'    onChange='' tabindex='13' ><option selected='selected' value='170'>COLOMBIA</option>
+</select>
+        &nbsp;<font color="#FF0000"></font>
+        <input type="hidden" id="idCont" name="idCont" value="1">
+        <span class="glyphicon form-control-feedback" aria-hidden="true"></span>
+        <div class="help-block with-errors" ></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="form-group div_infDivipola div_infPersonal" id="div_infPersonal" >
+    <div class="col-md-6">
+      <label class="control-label" id="lbl_deptop" for="label">
+        Departamento <font color="#FF0000">*</font>
+      </label>
+
+      <select name="idDpto" class='form-control field select maximun'
+                                 id="selectDpto" tabindex='12'  tabindex='14' >
+<option value='91'>AMAZONAS</option>
+<option value='5'>ANTIOQUIA</option>
+<option value='81'>ARAUCA</option>
+<option value='8'>ATLANTICO</option>
+<option value='13'>BOLIVAR</option>
+<option value='15'>BOYACA</option>
+<option value='17'>CALDAS</option>
+<option value='18'>CAQUETA</option>
+<option value='85'>CASANARE</option>
+<option value='19'>CAUCA</option>
+<option value='20'>CESAR</option>
+<option value='27'>CHOCO</option>
+<option value='23'>CORDOBA</option>
+<option value='25'>CUNDINAMARCA</option><option selected='selected' value='11'>D.C.</option>
+<option value='94'>GUAINIA</option>
+<option value='95'>GUAVIARE</option>
+<option value='41'>HUILA</option>
+<option value='44'>LA GUAJIRA</option>
+<option value='47'>MAGDALENA</option>
+<option value='50'>META</option>
+<option value='52'>NARINO</option>
+<option value='54'>NORTE DE SANTANDER</option>
+<option value='86'>PUTUMAYO</option>
+<option value='63'>QUINDIO</option>
+<option value='66'>RISARALDA</option>
+<option value='88'>SAN ANDRES</option>
+<option value='68'>SANTANDER</option>
+<option value='70'>SUCRE</option>
+<option value='1'>TODOS</option>
+<option value='73'>TOLIMA</option>
+<option value='76'>VALLE DEL CAUCA</option>
+<option value='97'>VAUPES</option>
+<option value='99'>VICHADA</option>
+</select>
+      <span class="glyphicon form-control-feedback" aria-hidden="true"></span>
+      <div class="help-block with-errors" ></div>
+      <font color="#FF0000"></font>
+    </div>
+  </div>
+
+  <div class='form-group div_infDivipola div_infPersonal' id="foli112"  >
+    <div class="col-md-6">
+      <label class="control-label" id="lbl_municipio" for="label2">
+        Municipio <font color="#FF0000">*</font>
+      </label>
+
+      <select name="idMuni" class='form-control field select maximun'
+                                 id="selectMuni" tabindex='13'  tabindex='15' ><option selected='selected' value='1'>BOGOTA</option>
+</select>
+      <span class="glyphicon form-control-feedback" aria-hidden="true"></span>
+      <div class="help-block with-errors" ></div>
+    </div>
+  </div>
+</div>  <!--  Div infPersona -->
+
+    <!--
+        <div class='form-grooup'>
+      <label class="control-label" id="lbl_tema" for="campo_tema">Tema</label>
+
+        <div>
+        <select id="campo_tema" name="tema"
+                class="field select maximun" tabindex="11">
+                <option value="0" selected="selected">Seleccione</option>
+                <option value="1">Acerca del Ministerio</option>
+                <option value="2">correlibre</option>
+                <option value="3">Protecci&oacute;n Social</option>
+                <option value="4">Atenci&oacute;n al Ciudadano</option>
+                <option value="5">Centro de Comunicaciones</option>
+            </select>
+        &nbsp;<font color="#FF0000">*</font>
+      </div>
+        </li>
+        &nbsp;
+        -->
+    <script>
+    $solicitante =0;
+    $soli = false;
+    $( document ).ready(function() {
+      $("#agregarP").hide();
+    });
+   $(this).fadeOut('slow');
+   $( "#campo_direccion" ).click(function() {
+      $("#pop").fadeIn('slow');
+   });
+   $( "#campo_direccion" ).focus(function() {
+       $("#pop").fadeIn('slow');
+       $("#ord1").focus();
+   });
+   //Función para cerrar el popup
+   $("#cerrar").click(function (){
+      $("#pop").fadeOut('slow');
+   });
+   $("#cerrar2").click(function (){
+      $("#pop").fadeOut('slow');
+      funDir();
+   });
+
+
+   $("#ord1").change(function(){ funDir(); });
+   $("#dirNumero1").change(function(){ funDir(); });
+   $("#dirNumero2").change(function(){ funDir(); });
+   $("#dirNumero3").change(function(){ funDir(); });
+   $("#ord2").change(function(){ funDir(); });
+   $("#dirAdicional").change(function(){ funDir(); });
+
+
+   function funDir(){
+     if($("#dirNumero1").val() && $("#dirNumero2").val() ){
+        dir = $("#ord1").val() + " " + $("#dirNumero1").val() + " # " + $("#dirNumero2").val() + " " + $("#ord4").val() + " - " + $("#dirNumero3").val() + " "+$("#ord2").val()+ " " +$('#dirAdicional').val();
+        $("#campo_direccion").val(dir);
+     }
+   }
+   function agregarFila() {
+       //$solicitante++;
+       //console.log($solicitante);
+       if(!validarFormulario('persona')){
+        console.log("Error de validacion");
+        return;
+       }
+       $('#countUsers').val(parseInt($('#countUsers').val())+1);
+       var idUs=$('#countUsers').val();
+       tipoRem = $("#tipoRem").val();
+           var idTema = 13;
+            if(tipoRem==1) tipoRemText = "Solicitante y titular";
+            if(tipoRem==1) tipoRemText = "Solicitante";
+        if(tipoRem==3) {tipoRemText = "Apoderado"; $solicitante =1;
+         // if($idTema==10)$("#container-3").hide();
+         // if($idTema==11)$("#container-6").hide();
+        }
+
+            identificacion = $("#campo_numid").val();
+        nombres = $("#nombre_remitente").val() + " "+ $("#apellidos_remitente").val() +" "+ $("#apellido2_remitente").val();
+            direccion = $("#campo_direccion").val();
+            email = $("#campo_email").val();
+        telefono = $("#telefono").val()+ " "+$("#telefono_movil").val();
+//      var indexPersona = person+idUs;
+//      console.log(indexPersona);
+            var htmlTags = '<tr id="person'+idUs+'">'+
+                    '<td><span class="tipoRem hidden">'+tipoRem+'</span>'+ tipoRemText + '</td>'+
+                    '<td><span class="numIdentificacion">' + identificacion + '</span></td>'+
+                    '<td><span class="nombre_remitente">' + $("#nombre_remitente").val() + '</span> <span class="apellidos_remitente">'+ $("#apellidos_remitente").val() +" "+ $("#apellido2_remitente").val()+ '</span></td>'+
+                    '<td><span class="direccion">' + direccion + '</span></td>'+
+                    '<td><span class="email">' + email + '</span></td>'+
+                    '<td><span class="telefono">' + $("#campo_telefono").val() + '</span> <span class="telefono_movil">'+$("#campo_telefono_movil").val()+'</span></td>'+
+                    '<td><img src="../img/icono_borrar.png" width="20" onclick="borrarPersona('+idUs+','+tipoRem+')" style="cursor:pointer;" ></td>'+
+            '<td class="hidden">'+
+            '<span class="tipoDocumento">'+$("#tipoDocumento").val()+'</span>'+
+            '<span class="mediorespuesta">'+$("#campo_mediorespuesta").val()+'</span>'+
+            '<span class="idPais">'+$("#selectPais").val()+'</span>'+
+            '<span class="idDpto">'+$("#selectDpto").val()+'</span>'+
+            '<span class="idMuni">'+$("#selectMuni").val()+'</span>'+
+            '<span class="idCont">1</span>'+
+            '</td>'+
+                '</tr>';
+
+
+        $('#tablaUsuarios tbody').append(htmlTags);
+        $('#infPersona').hide();
+
+        if(tipoRem==1) {$soli=true; $solicitante++;}
+        if(tipoRem==2) {$soli=true;  $solicitante++;}
+        //if(tipoRem==3 && $soli==true){$solicitante++;}
+        if(tipoRem==3) {$soli=true;  $solicitante++;}
+
+        console.log("Añadido");
+        //$solicitante++;
+        console.log($solicitante);
+        $("#agregarP").show();
+      }
+  function limpiarDatos(){
+      $("#nombre_remitente").val("");
+      $("#campo_numid").val("");
+      $("#apellidos_remitente").val("");
+      $("#apellido2_remitente").val("");
+      $("#campo_direccion").val("");
+      $("#campo_email").val("");
+      $("#telefono").val("");
+  }
+  function agregarPersona(){
+      $('#infPersona').show();
+      limpiarDatos();
+      $('#agregarP').hide();
+
+  }
+
+  function borrarPersona(index,tipo){
+      console.log("BORRANDO"+index);
+      $("#person" + index).remove();
+      console.log(tipo);
+      if(tipo == 1 || tipo == 2){
+          $soli==false;
+          $solicitante=0;
+      }
+  }
+
+
+</script>
+   <div class="alert alert-warning alert-dismissible " role="alert" id="agregarP" >
+      
+      <input type="button" onClick="agregarPersona();" Value="Agregar otro solicitante" id="agregarPp" >
+  </div>
+  <center>
+    <input type="button" onClick="agregarFila();" class='btn-clear' Value="Confirmar Datos" id="confirmarPersona">
+  </center>
+
+
+  <div class='form-group'>
+  <div class="col-md-12">
+    <input type="hidden" id="countUsers" name="countUsers" value=0>
+  <table id="tablaUsuarios" width="100%" class="table">
+  <thead>
+    <tr>
+      <th>Tipo Solicitante</th>
+      <th>Identificación</th>
+      <th>Nombres</th>
+      <th>Dirección</th>
+      <th>E-mail</th>
+      <th>Teléfono</th>
+      <th>Acción</th>
+    </tr>
+  </thead>
+    <tbody>
+    </tbody>
+  </table>
+</div>
+</div>
+  <div class='form-group'>
+  <!--
+    <div class="col-md-6">
+      <label class="control-label" id="title_tipoPoblacion" for="tipoPoblacion">
+        Tipo de poblaci&oacute;n <font color="#FF0000">*</font>
+      </label>
+
+      <select id="tipoPoblacion" name="tipoPoblacion[]" multiple
+        class="form-control field select select-multiple maximun" tabindex="17" size="8"
+         data-error="Debe seleccionar un tipo de población" required>
+      </select>
+
+      <span class="glyphicon form-control-feedback" aria-hidden="true"></span>
+      <div class="help-block with-errors" ></div>
+    </div>
+    -->
+  </div>
+
+  <input type="hidden" id="g-recaptcha-response" name="g-recaptcha-response">
+  <input type="hidden" id="captcha_valido" name="captcha_valido">
+</fieldset>
+
+<ul class="pager">
+  <!-- <li class="previous disabled"><a href="#">&larr; Anterior</a></li> -->
+  <li class="next btnNext "><input class='btn-clear' type='button' value='Siguiente &rarr;'></li>
+</ul>
+    <script>
+    $( document ).ready(function() {
+      $("#agregarP").hide();
+    });
+   $("#pop").fadeOut('slow');
+
+ $("#tipoRem").popover({title: 'Titular del trámite',placement:"top", content: '<ul><li></li><li>Si efectúa el trámite a través de un intermediario o tercero, seleccione "Apoderado”</li>',html:true});
+
+</script>
+          <!-- <diNumero identificacion -->
+        </div>
+
+        <div class="tab-pane " id="tab22">
+          
+ <div class='form-group'>
+  <div class='col-md-12'>
+    <label class='control-label' id='title_tipoPoblacion'
+      for='tipoPoblacion'>
+    </label>
+      <select name="tema_1" id='tema_1' class='form-control field select maximun' onChange='cambioTema(1);' required style="width: 80%;">
+<option value="0">----- Seleccione ----</option>
+</select>
+
+    </div>
+  </div> <hr><div class="alert alert-info" >
+     <strong></strong>
+           
+       </div>          <!-- <a class="btn btn-primary btnPrevious" >Previous</a> -->
+          <ul class="pager">
+            <!-- <li class="previous disabled"><a href="#">&larr; Anterior</a></li> -->
+            <li class="next btnNext "><input type='button' class='btn-clear' onclick="cambiarTab()" value='Siguiente &rarr;'></li>
+          </ul>
+        </div>
+
+        
+        <input type="hidden" name="temaCambiado" id="temaCambiado" value="">
+        <input type="hidden" name="jsonArrTemas"  value='{"1":"13"}'>
+        <input type="hidden" name="idTema"  value="1">
+
+        <div class="tab-pane" id="tab33">
+          
+<div class='form-group'>
+  <div class="alert alert-info col-md-12">
+  </div>
+</div>
+
+<div class='form-group col-md-12' id="foli4" >
+  <div class="col-md-12">
+    <label class="control-label" id="lbl_asunto" for="campo_asunto">
+      Asunto <font color="#FF0000">*</font>
+    </label>
+    <div>
+      <input id="campo_asunto" name="asunto" type="text" size="80%"
+        class="form-control" value="" minlength="20" maxlength="255" tabindex="18"
+        required data-error="Se requiere un Asunto. Minimo 20 caracteres." pattern=".{20,}"/>
+        <span class="glyphicon form-control-feedback" aria-hidden="true"></span>
+        <div class="help-block with-errors" ></div>
+    </div>
+  </div>
+</div>
+
+<div class='form-group col-md-12' id="foli111">
+  <div class="col-md-12">
+    <label class="control-label" id="lbl_comentario" for="campo_comentario">
+      Contenido de la solicitud <font color="#FF0000">*</font>
+    </label>
+    <div>
+      <textarea id="campo_comentario" name="comentario" class="form-control" rows="10" cols="100" tabindex="19"
+        required data-error="Se requiere un Texto de la comunicación. Minimo 50 caracteres." minlength="50" pattern=".{50,}"
+      ></textarea>
+      <span class="glyphicon form-control-feedback" aria-hidden="true"></span>
+      <div class="help-block with-errors" ></div>
+    </div>
+  </div>
+  <div align="right" id="charNum"></div>
+</div>
+
+<ul class="pager">
+  <!-- <li class="previous disabled"><a href="#">&larr; Anterior</a></li> -->
+  <li class="next btnNext"><a href="#">Siguiente &rarr;</a></li>
+</ul>
+        </div>
+        
+        <div class="tab-pane" id="tab2">
+	  <fieldset class='tarjeta'>
+           <h3><span>&nbsp;2&nbsp;</span>Información solicitante</h3>
+          <link rel="stylesheet" href="../dist/css/1.12.1.jquery-ui.css">
+<script src="../dist/js/jquery.validate.js"></script>
+<script src="../dist/js/jquery-ui.1.12.1.js"></script>
+
+
+<div class='form-group'>
+  <div id="formAdicional" class="alert col-md-12">
+    <form class="form" id = "FormSurvey" data-toggle="validator" role="form" method="post" enctype="multipart/form-data" action="../radicacion/metadatos.php">
+<div id='FAIR_ULTRA' class='form-group col-md-6 ><label for='AIR_ULTRA'>¿La siguiente PQRS está relacionada con la suspensión de operación de VIVA y /o ULTRA?</label><br><select  name='AIR_ULTRA' id='AIR_ULTRA'  class = 'selectpicker form-control'  required  ><option value=''> -- Seleccione -- </option><option  value=SI  >SI</option><option  value=NO  >NO</option></select></div><div class='clearfix'></div>
+<div id='FAEROLINEA' class='form-group col-md-6 ><label for='AEROLINEA'>Indique la aerolínea:</label><br><select  name='AEROLINEA' id='AEROLINEA'  class = 'selectpicker form-control'  required  ><option value=''> -- Seleccione -- </option><option  value=VIVA AIR  >VIVA AIR</option><option  value=ULTRA AIR  >ULTRA AIR</option></select></div><div class='clearfix'></div>
+<div id='FRESERVA' class='form-group col-md-6 ><label for='RESERVA'>Indique el número de reserva:</label><br><input type='text' name='RESERVA' id='RESERVA' placeholder='' value='' class='form-control'  maxlength='10'  required  /></div><div class='clearfix'></div>
+<div id='FCAMPO_RELACION' class='form-group col-md-6 ><label for='CAMPO_RELACION'>Su PQRS esta relacionada con:</label><br><select  name='CAMPO_RELACION' id='CAMPO_RELACION'  class = 'selectpicker form-control'  required  ><option value=''> -- Seleccione -- </option><option  value=No le informaron acerca de las novedades del vuelo  >No le informaron acerca de las novedades del vuelo</option><option  value=No puede hacer uso del váucher  >No puede hacer uso del váucher</option><option  value=No puede radicar su PQRS en los canales de atención de la aerolínea  >No puede radicar su PQRS en los canales de atención de la aerolínea</option><option  value=No ha recibido el reembolso del tiquete  >No ha recibido el reembolso del tiquete</option><option  value=Se encuentra en el exterior y no ha recibido asistencia de la aerolínea  >Se encuentra en el exterior y no ha recibido asistencia de la aerolínea</option><option  value=Otro  >Otro</option><option  value=No_le_informaron_acerca_de_las_novedades_del_vuelo  >No le informaron acerca de las novedades del vuelo</option><option  value=No_puede_hacer_uso_del_vaucher  >No puede hacer uso del váucher</option><option  value=No_puede_radicar_su_PQRS_en_los_canales_de_atencion_de_la_aerolínea  >No puede radicar su PQRS en los canales de atención de la aerolínea</option></select></div><div class='clearfix'></div>
+<div id='FNIVEL_EDUCATIVO' class='form-group col-md-6 ><label for='NIVEL_EDUCATIVO'>Nivel educativo</label><br><select  name='NIVEL_EDUCATIVO' id='NIVEL_EDUCATIVO'  class = 'selectpicker form-control'  ><option value=''> -- Seleccione -- </option><option  value=SIN EDUCACION  >SIN EDUCACION</option><option  value=PREESCOLAR  >PREESCOLAR</option><option  value=BASICA  >BASICA</option><option  value=MEDIA SUPERIOR  >MEDIA SUPERIOR</option></select></div><div class='clearfix'></div>
+<div id='FGENERO_DEL_PETICIONARIO' class='form-group col-md-6 ><label for='GENERO_DEL_PETICIONARIO'>Género del peticionario</label><br><select  name='GENERO_DEL_PETICIONARIO' id='GENERO_DEL_PETICIONARIO'  class = 'selectpicker form-control'  ><option value=''> -- Seleccione -- </option><option  value=FEMENINO  >FEMENINO</option><option  value=MASCULINO  >MASCULINO</option><option  value=INTERSEXUAL  >INTERSEXUAL</option></select></div><div class='clearfix'></div>
+<div id='FRAZON_SOCIAL' class='form-group col-md-6 ><label for='RAZON_SOCIAL'>Nombre o Razón social del implicado</label><br><input type='text' name='RAZON_SOCIAL' id='RAZON_SOCIAL' placeholder='' value='' class='form-control'  maxlength='100'  required  /></div><div class='clearfix'></div>
+<div id='FESTADO_CIVIL' class='form-group col-md-6 ><label for='ESTADO_CIVIL'>Estado civil</label><br><select  name='ESTADO_CIVIL' id='ESTADO_CIVIL'  class = 'selectpicker form-control'  ><option value=''> -- Seleccione -- </option><option  value=SOLTERO  >SOLTERO</option><option  value=CASADO  >CASADO</option><option  value=DIVORCIADO  >DIVORCIADO</option><option  value=VIUDO  >VIUDO</option><option  value=UMH  >UMH</option></select></div><div class='clearfix'></div>
+<div id='FGRUPO_ETNICO' class='form-group col-md-6 ><label for='GRUPO_ETNICO'>Grupo étnico</label><br><select  name='GRUPO_ETNICO' id='GRUPO_ETNICO'  class = 'selectpicker form-control'  ><option value=''> -- Seleccione -- </option><option  value=INDIGENA  >INDIGENA</option><option  value=AFROCOLOMBIANO  >AFROCOLOMBIANO</option><option  value=RAIZAL  >RAIZAL</option><option  value=PALENQUERO  >PALENQUERO</option><option  value=ROM - GITANO  >ROM - GITANO</option><option  value=NO APLICA  >NO APLICA</option></select></div><div class='clearfix'></div>
+<div id='FPERSONA_RELACIONADA' class='form-group col-md-6 ><label for='PERSONA_RELACIONADA'>Empresa o Persona relacionada</label><br><input type='text' name='PERSONA_RELACIONADA' id='PERSONA_RELACIONADA' placeholder='' value='' class='form-control'  maxlength='100'  required  /></div><div class='clearfix'></div>
+<div id='FPROTECCION_CONSTITUCIONAL' class='form-group col-md-6 ><label for='PROTECCION_CONSTITUCIONAL'>Protección constitucional</label><br><select  name='PROTECCION_CONSTITUCIONAL' id='PROTECCION_CONSTITUCIONAL'  class = 'selectpicker form-control'  required  ><option value=''> -- Seleccione -- </option><option  value=PCD - FISICA  >PCD - FISICA</option><option  value=PCD - PSIQUICA  >PCD - PSIQUICA</option><option  value=PCD - SENSORIAL  >PCD - SENSORIAL</option><option  value=MUJER CABEZA DE FAMILIA  >MUJER CABEZA DE FAMILIA</option><option  value=VICTIMA DE CONFLICTO ARMADO  >VICTIMA DE CONFLICTO ARMADO</option><option  value=EXTREMA POBREZA  >EXTREMA POBREZA</option><option  value=MUJER EN ESTADO DE EMBARAZO  >MUJER EN ESTADO DE EMBARAZO</option><option  value=TERCERA EDAD  >TERCERA EDAD</option><option  value=NO APLICA  >NO APLICA</option></select></div><div class='clearfix'></div>
+<div id='FTIPO_DE_VIGILADO' class='form-group col-md-6 ><label for='TIPO_DE_VIGILADO'>Tipo de vigilado</label><br><select  name='TIPO_DE_VIGILADO' id='TIPO_DE_VIGILADO'  class = 'selectpicker form-control'  required  ><option value=''> -- Seleccione -- </option><option  value=OTM – OPERADORES TRANSPORTE MULTIMODAL  >OTM – OPERADORES TRANSPORTE MULTIMODAL</option><option  value=AT – AUTORIDADES DE TRANSITO  >AT – AUTORIDADES DE TRANSITO</option><option  value=ES – EMPRESAS DE TRANSPORTE ESPECIAL  >ES – EMPRESAS DE TRANSPORTE ESPECIAL</option><option  value=CG -  EMPRESAS DE TRANSPORTE DE CARGA  >CG -  EMPRESAS DE TRANSPORTE DE CARGA</option><option  value=MX – EMPRESAS DE TRANSPORTE MIXTO  >MX – EMPRESAS DE TRANSPORTE MIXTO</option><option  value=EC -  EMPRESAS CARROCERAS  >EC -  EMPRESAS CARROCERAS</option><option  value=TC – TRANSPORTE POR CABLE  >TC – TRANSPORTE POR CABLE</option><option  value=CIA – CENTRO INTEGRALES DE ATENCION A CONDUCTORES  >CIA – CENTRO INTEGRALES DE ATENCION A CONDUCTORES</option><option  value=PC – EMPRESAS DE PASAJEROS POR CARRETERA  >PC – EMPRESAS DE PASAJEROS POR CARRETERA</option><option  value=OT – ORGANISMOS DE TRANSITO  >OT – ORGANISMOS DE TRANSITO</option><option  value=CDA – CENTROS DE DIAGNOSTICO AUTOMOTOR  >CDA – CENTROS DE DIAGNOSTICO AUTOMOTOR</option><option  value=CRC -  CENTROS DE RECONOCIMIENTO DE CONDUCTORES  >CRC -  CENTROS DE RECONOCIMIENTO DE CONDUCTORES</option><option  value=CEA – CENTRO DE ENSEÑANZA AUTOMOVILISTICA  >CEA – CENTRO DE ENSEÑANZA AUTOMOVILISTICA</option><option  value=OAC – ORGANISMOS ACREDITADORES Y/O CERTIFICADORES  >OAC – ORGANISMOS ACREDITADORES Y/O CERTIFICADORES</option><option  value=TUM – TRANSPORTE URBANO Y MASIVO  >TUM – TRANSPORTE URBANO Y MASIVO</option><option  value=IAC -  INSFRAESTRUCTURA AEROPORTUARIA CONCESIONADA (NODO)  >IAC -  INSFRAESTRUCTURA AEROPORTUARIA CONCESIONADA (NODO)</option><option  value=IANC – INFRAESTRUCTURA AEROPORTUARIA NO CONCESIONADA  (NODO)  >IANC – INFRAESTRUCTURA AEROPORTUARIA NO CONCESIONADA  (NODO)</option><option  value=ETA – EMPRESAS DE TRANSPORTE AEREO  >ETA – EMPRESAS DE TRANSPORTE AEREO</option><option  value=SC – SERVICIOS CONEXOS  >SC – SERVICIOS CONEXOS</option><option  value=IFC – INFRAESTRUCTURA FERREA CONCESIONADA (NODO Y MODO)  >IFC – INFRAESTRUCTURA FERREA CONCESIONADA (NODO Y MODO)</option><option  value=IFNC – INFRAESTRUCTURA FERREA NO CONCESIONADA (NODO Y MODO)  >IFNC – INFRAESTRUCTURA FERREA NO CONCESIONADA (NODO Y MODO)</option><option  value=OF – OPERADORES FERREOS (MEDIO)  >OF – OPERADORES FERREOS (MEDIO)</option><option  value=PMOSF – PROVEEDOR DE MANO DE OBRA SERVICIO FERREO  >PMOSF – PROVEEDOR DE MANO DE OBRA SERVICIO FERREO</option><option  value=TTTA – TERMINALES DE TRANSPORTE TERRESTRE AUTOMOTOR (NODO)  >TTTA – TERMINALES DE TRANSPORTE TERRESTRE AUTOMOTOR (NODO)</option><option  value=ICC – INFRAESTRUCTURA CARRETERA CONCESIONADA (MODO)  >ICC – INFRAESTRUCTURA CARRETERA CONCESIONADA (MODO)</option><option  value=ICNC - INFRAESTRUCTURA CARRETERA NO CONCESIONADA (MODO)  >ICNC - INFRAESTRUCTURA CARRETERA NO CONCESIONADA (MODO)</option><option  value=IPM – INSFRAESTRUCTURA PORTUARIA MARITIMA  >IPM – INSFRAESTRUCTURA PORTUARIA MARITIMA</option><option  value=TM – EMPRESAS DE TRANSPORTE MARITIMO (MEDIO)  >TM – EMPRESAS DE TRANSPORTE MARITIMO (MEDIO)</option><option  value=OPM – OPERADORES PORTUARIOS MARITIMOS  >OPM – OPERADORES PORTUARIOS MARITIMOS</option><option  value=IPF – INFRAESTRUCTURA PORTUARIA FLUVIAL  >IPF – INFRAESTRUCTURA PORTUARIA FLUVIAL</option><option  value=OPF – OPERADORES PORTUARIOS FLUVIALES  >OPF – OPERADORES PORTUARIOS FLUVIALES</option><option  value=ETF – EMPRESAS DE TRANSPORTE FLUVIAL  >ETF – EMPRESAS DE TRANSPORTE FLUVIAL</option><option  value=ST - SUPERTRANSPORTE  >ST - SUPERTRANSPORTE</option></select></div><div class='clearfix'></div>
+<div id='FTIPO_DE_PQR' class='form-group col-md-6 ><label for='TIPO_DE_PQR'>Tipo de PQR</label><br><select  name='TIPO_DE_PQR' id='TIPO_DE_PQR'  class = 'selectpicker form-control'  ><option value=''> -- Seleccione -- </option><option  value=PETICION   >PETICION </option><option  value=QUEJA  >QUEJA</option><option  value=RECLAMO  >RECLAMO</option><option  value=DENUNCIA  >DENUNCIA</option><option  value=SOLICITUD  >SOLICITUD</option><option  value=FELICITACION  >FELICITACION</option></select></div><div class='clearfix'></div>
+<div id='FFECHA_DE_LOS_HECHOS' class='form-group col-md-6 ><label for='FECHA_DE_LOS_HECHOS'>Fecha de los hechos  (AAAA-MM-DD)</label><br><input type='text' name='FECHA_DE_LOS_HECHOS' id='FECHA_DE_LOS_HECHOS' placeholder='' value='' class='form-control'  maxlength='10'  required  class='required_form hasDatepicker'  /></div><div class='clearfix'></div>
+<div id='FTIPO_DE_SOLICITUD' class='form-group col-md-6 ><label for='TIPO_DE_SOLICITUD'>Tipo de solicitud</label><br><select  name='TIPO_DE_SOLICITUD' id='TIPO_DE_SOLICITUD'  class = 'selectpicker form-control'  required  ><option value=''> -- Seleccione -- </option><option  value=SOLICITUD DE INFORMACIÓN  >SOLICITUD DE INFORMACIÓN</option><option  value=ORIENTACIÓN Y/O CONSULTA  >ORIENTACIÓN Y/O CONSULTA</option><option  value=EXAMINAR Y/O REQUERIR COPIAS DE DOCUMENTOS  >EXAMINAR Y/O REQUERIR COPIAS DE DOCUMENTOS</option><option  value=PRESTACIÓN DE UN SERVICIO  >PRESTACIÓN DE UN SERVICIO</option><option  value=SERVICIOS AÉREOS  >SERVICIOS AÉREOS</option><option  value=RESOLUCIÓN DE UNA SITUACIÓN JURÍDICA  >RESOLUCIÓN DE UNA SITUACIÓN JURÍDICA</option><option  value=RECONOCIMIENTO DE UN DERECHO  >RECONOCIMIENTO DE UN DERECHO</option><option  value=INTERVENCIÓN DE UNA AUTORIDAD O FUNCIONARIO  >INTERVENCIÓN DE UNA AUTORIDAD O FUNCIONARIO</option><option  value=INTERPONER RECURSOS  >INTERPONER RECURSOS</option><option  value=DENUNCIA  >DENUNCIA</option><option  value=FELICITACIÓN  >FELICITACIÓN</option><option  value=RECLAMO  >RECLAMO</option></select></div><div class='clearfix'></div>
+<div id='FTIPO_DE_SOLICITANTE' class='form-group col-md-6 ><label for='TIPO_DE_SOLICITANTE'>Tipo de solicitante</label><br><select  name='TIPO_DE_SOLICITANTE' id='TIPO_DE_SOLICITANTE'  class = 'selectpicker form-control'  required  ><option value=''> -- Seleccione -- </option><option  value=NIÑO  >NIÑO</option><option  value=NIÑA  >NIÑA</option><option  value=ADOLESCENTE  >ADOLESCENTE</option><option  value=PERSONA NATURAL  >PERSONA NATURAL</option><option  value=PERSONA JURIDICA  >PERSONA JURIDICA</option><option  value=APODERADO  >APODERADO</option></select></div><div class='clearfix'></div>
+<div id='FDESCRIPCION_DE_HECHOS' class='form-group col-md-12 style='width: 100%;'><label for='DESCRIPCION_DE_HECHOS'>Descripción de los hechos</label><br><textarea  maxlength='1999'  required  rows='5' name='DESCRIPCION_DE_HECHOS' id='DESCRIPCION_DE_HECHOS' class='form-control'></textarea></div><div class='clearfix'></div>
+<hr><input type='hidden' name='id_encuesta' id='id_encuesta' placeholder='' value='13/' class=''  /><input type='hidden' name='_geolocation' id='_geolocation' placeholder='' value='' class=''  /></form>  </div>
+</div>
+<script src="../survey/js/SaveForm.validate.js"></script>
+<script src="../survey/js/SaveForm.complementAutocomplete.js"></script>
+<script src="../survey/js/SaveForm.js"></script>
+
+<ul class="pager">
+  <!-- <li class="previous disabled"><a href="#">&larr; Anterior</a></li> -->
+  <li class="next btnNext"><input type='button' class='btn-clear' value='Siguiente &rarr;'></li>
+</ul>
+<script>
+$("#CHIP").popover({title: 'El CHIP',placement:"top", content: "Es el Código Homologado de Identificación Predial, lo encuentra en el Certificado Catastral del predio emitido por la Unidad Administrativa Especial de Catastro Distrital"});
+</script>
+
+<script>
+        // Función que se ejecuta al cambiar la selección del select
+        function mostrarMensajePQR() {
+            var tipoPQR = document.getElementById('TIPO_DE_PQR');
+            var selectedOptionPQR = tipoPQR.options[tipoPQR.selectedIndex].value;
+                        
+            if (selectedOptionPQR === 'PETICION') {
+                alert('Seleccionaste la opción 1 en TIPO_DE_PQR');
+            } else if (selectedOptionPQR === 'QUEJA') {
+                alert('Seleccionaste la opción 2 en TIPO_DE_PQR');
+            } else if (selectedOptionPQR === 'RECLAMO') {
+                alert('Seleccionaste la opción 2 en TIPO_DE_PQR');
+            } else if (selectedOptionPQR === 'DENUNCIA') {
+                alert('Seleccionaste la opción 2 en TIPO_DE_PQR');
+            } else if (selectedOptionPQR === 'SOLICITUD') {
+                alert('Seleccionaste la opción 2 en TIPO_DE_PQR');
+            } else if (selectedOptionPQR === 'FELICITACION') {
+                alert('Seleccionaste la opción 2 en TIPO_DE_PQR');
+            }         
+
+        }
+
+        function mostrarMensajeSolicitud() {
+            var tipoSolicitud = document.getElementById('TIPO_DE_SOLICITUD');            
+            var selectedOptionSolicitud = tipoSolicitud.options[tipoSolicitud.selectedIndex].value;            
+               
+            if (selectedOptionSolicitud === 'SOLICITUD') {
+                alert('Seleccionaste la opción A en TIPO_DE_SOLICITUD');
+            } else if (selectedOptionSolicitud === 'ORIENTACIÓN') {
+                alert('Seleccionaste la opción B en TIPO_DE_SOLICITUD');
+            } else if (selectedOptionSolicitud === 'EXAMINAR') {
+                alert('Seleccionaste la opción B en TIPO_DE_SOLICITUD');
+            } else if (selectedOptionSolicitud === 'PRESTACIÓN') {
+                alert('Seleccionaste la opción B en TIPO_DE_SOLICITUD');
+            } else if (selectedOptionSolicitud === 'SERVICIOS') {
+                alert('Seleccionaste la opción B en TIPO_DE_SOLICITUD');
+            } else if (selectedOptionSolicitud === 'RESOLUCIÓN') {
+                alert('Seleccionaste la opción B en TIPO_DE_SOLICITUD');
+            } else if (selectedOptionSolicitud === 'RECONOCIMIENTO') {
+                alert('Seleccionaste la opción B en TIPO_DE_SOLICITUD');
+            } else if (selectedOptionSolicitud === 'INTERVENCIÓN') {
+                alert('Seleccionaste la opción B en TIPO_DE_SOLICITUD');
+            } else if (selectedOptionSolicitud === 'INTERPONER') {
+                alert('Seleccionaste la opción B en TIPO_DE_SOLICITUD');
+            } else if (selectedOptionSolicitud === 'DENUNCIA') {
+                alert('Seleccionaste la opción B en TIPO_DE_SOLICITUD');
+            } else if (selectedOptionSolicitud === 'FELICITACIÓN') {
+                alert('Seleccionaste la opción B en TIPO_DE_SOLICITUD');
+            } else if (selectedOptionSolicitud === 'RECLAMO') {
+                alert('Seleccionaste la opción B en TIPO_DE_SOLICITUD');
+            }
+        }
+        
+        // Función de inicialización que agrega la escucha de eventos al select
+        function init() {
+            var tipoPQR = document.getElementById('TIPO_DE_PQR');
+            var tipoSolicitud = document.getElementById('TIPO_DE_SOLICITUD');
+            
+            tipoPQR.addEventListener('change', mostrarMensajePQR);
+            tipoSolicitud.addEventListener('change', mostrarMensajeSolicitud);
+        }
+        
+        // Llamada a la función de inicialización cuando se carga la página
+        window.addEventListener('load', init);
+</script>
+
+<script language="javascript" type="text/javascript">
+
+
+
+$(document).ready(
+  function() {
+    $("#AIR_ULTRA").change(
+      //var  = document.getElementById('AIR_ULTRA');
+      function() {
+        var x=document.getElementById('AIR_ULTRA').value;
+        if(x=='NO'){
+          document.getElementById('AEROLINEA').style.display = 'none';
+          //document.getElementById('RESERVA').style.display = 'none';
+          document.getElementById('CAMPO_RELACION').style.display = 'none';
+          document.getElementById('FAEROLINEA').style.display = 'none';
+          //document.getElementById('FRESERVA').style.display = 'none';
+          document.getElementById('FRESERVA').required = false;
+          document.getElementById('FCAMPO_RELACION').style.display = 'none';
+        }
+        else{
+          document.getElementById('AEROLINEA').style.display = 'block';
+          //document.getElementById('RESERVA').style.display = 'block';
+          document.getElementById('CAMPO_RELACION').style.display = 'block';
+          document.getElementById('FAEROLINEA').style.display = 'block';
+          //document.getElementById('FRESERVA').style.display = 'block';
+          document.getElementById('FRESERVA').required = true;
+          document.getElementById('FCAMPO_RELACION').style.display = 'block';
+        }
+        
+      });
+  }
+);
+
+</script>          </fieldset>
+        </div>
+        <div class="tab-pane" id="tab3" >
+        	  <fieldset class='tarjeta'>
+           <h3><span>&nbsp;3&nbsp;</span>Documentos anexos a la solicitud</h3>
+          <div class='form-group' id="foli111">
+            <div class="col-md-12">
+              <link href='https://fonts.googleapis.com/css?family=Titillium+Web:400' rel='stylesheet' type='text/css'>
+              <!--  <form action="../uploadFiles/uploadFile.php" class="dropzone dz-clickable" id="uploadFiles"> -->
+              <div class="dropzone dz-clickable" id="uploadFiles">
+                <div class="dz-message d-flex flex-column">
+<button class='btnUploadGeneral'></button>
+                  Click para adjuntar archivos adicionales a enviar.
+                </div>
+              </div>
+              <!--  </form> -->
+            </div>
+          </div>
+          </fieldset>
+
+          <div id="log" class="col-md-12">
+            <div>
+              <div class="alert alert-success" role="alert">
+                <center>
+                  Puede verificar y/o modificar los datos, devolviendose en las pestañas.
+                  <br>
+                  Cuando este seguro presione <strong>"Enviar Solicitud."</strong>
+                </center>
+              </div>
+              <br>
+            </div>
+            <center>
+              <button type="button" id="envSolicitud" class="btn-clear">Enviar Solicitud</button>
+            </center>
+          </div>
+        </div>
+      </div>
+    </form>
+
+    <script src="https://www.google.com/recaptcha/api.js?render=6LdaJL4UAAAAAFnXGms5ucv43aBxAVeRd0uoYKQV"></script>
+
+    <script>
+      let upload_max_filesize = '20M'.slice(0, -1);
+      let reCAPTCHA_site_key = "6LdaJL4UAAAAAFnXGms5ucv43aBxAVeRd0uoYKQV";
+	let allowedTypes='.vcf,.ics,.pkpass,.zip,.csv,.xls,.jpg,.doc,.ppt,.odt,.png,.xlsx,.zip,.docx,.html,.ods,.tar,.mp4,.m4a,.pptx,.rar,.7z,.docx,.msg,.amr,.mpg,.jpeg,.pdf,.eml,.tif,.dat,.jfif,.wmv,.wav,.tiff,.mkv,.txt,.ps,.mp3,.ogg,.xlsm,.asf,.wav,.opus,.aaa,.aab,.mov,.aac,.3gpp,.p7z,.heic,.prn,.emz,.PNG,.xml,.avi,.zargo,.gif,.txt,.rtf,.dia,.HTML,.svg,.htm,.JPG_large,.xps,.php';
+    </script>
+
+    <script src="./funciones.js"></script>
+  </div>
+  </div>
+
+	    <script>
+     $('#modalTerminos').modal({
+	         backdrop: 'static',
+		 keyboard: false,
+		opacity: 0,
+    }); 
+    $("#autoAyudaSi").click(function() {
+      alert("En la SUPERTRANSPORTE estamos a su servicio, cualquier inquietud adicional no dude en contactarnos.");
+      var obj = {};
+    	var elements = document.getElementById("form-pqrs").querySelectorAll( "input, select, textarea" );
+
+      for ( var i = 0; i < elements.length; ++i ) {
+    		var element = elements[i];
+    		var name = element.name;
+    		var value = element.value;
+    		if ( name ) {
+          // alert("name"+name+":"+value);
+    			obj[ name ] = value;
+    		}
+    	}
+      //alert(JSON.stringify(obj));
+      $.ajax({
+        type: "POST",
+        url: "saveDataFrmWeb.php",
+        dataType: "json",
+        data: { dataa: JSON.stringify(obj) },
+        success: function(data){
+  	      window.location.assign("http://www.supertrasporte.gov.co");
+        }
+      });
+    });
+
+    $("#autoAyudaNo").click(function() {
+      $('.nav-tabs > .active').next('li').find('a').trigger('click');
+    });
+
+    $("#envSolicitud").click(function() {
+	    validarFormulario("enviado");
+      $('#form-pqrs').validator('update');
+    });
+
+    function cambiarImagen(tab){
+	console.log("Hola"+tab);    
+	if(tab == 1){
+	    document.getElementById("imagenTab").src="../img/FormTIC_ILUS1.svg";
+	}
+	else if(tab == 2){	
+	    document.getElementById("imagenTab").src="../img/FormTIC_ILUS2.svg"; 
+	}					      
+	else if(tab == 3){
+	      document.getElementById("imagenTab").src="../img/FormTIC_ILUS3.svg";                                                                      
+	}
+        else if(tab == 4){
+	       document.getElementById("imagenTab").src="../img/FormTIC_ILUS3.svg";                                                                  
+      	}
+    }
+
+    function validarFormulario(tab) {
+	    //console.log(tab);
+	    
+	    if (!tab || tab == "") {
+        tab = $('#pestanas  > li.active > a').attr("href");
+      }
+	    console.log(tab);
+      errorMsg = "";errField=false;
+
+      
+      var isIE11 = !!window.MSInputMethodContext;
+      idPais = $("#selectPais").val();idDpto = $("#selectDpto").val();
+      idMuni = $("#selectMuni").val(); idCont = $("#idCont").val();
+      numIdentificacion = $("#campo_numid").val();  tipoDocumento = $("#tipoDocumento").val();
+      nombre_remitente = $("#nombre_remitente").val();apellidos_remitente = $("#apellidos_remitente").val() + " " + $("#apellido2_remitente").val();
+      direccion = $("#campo_direccion").val();telefono = $("#campo_telefono").val();
+      telefono_movil = $("#campo_telefono_movil").val();
+      campo_asunto = $("#campo_asunto").val();
+      campo_comentario = $("#campo_comentario").val();
+
+      //if(!isIE11)
+      //tipoPoblacion = $("#tipoPoblacion option:selected").toArray().map(item => item.value+":"+item.text);
+        //tipoPoblacion = $("#tipoPoblacion option:selected").toArray().map({item.value+":"+item.text});
+      //tipoPoblacion =   $("#tipoPoblacion option:selected");
+      var tipoPoblacionSel = [];
+
+      $.each($("#tipoPoblacion option:selected"), function(){
+        tipoPoblacionSel[$(this).val()] = $(this).text();
+      });
+
+      tipoPoblacion = tipoPoblacionSel;
+      email = $("#campo_email").val();
+      email_verifica = $("#campo_email_verifica").val();
+      anonimo = $("#chkAnonimo").val();
+      medioRespuesta = $("#campo_mediorespuesta").val();
+      grecaptcharesponse = $("#g-recaptcha-response").val();
+      captcha_valido = $("#captcha_valido").val();
+      recaptcha_challenge_field = $("#recaptcha_challenge_field").val();
+      acepta_terminos = $("#tratamiento_datos_personales");
+      tema_principal = $("#tema_1").val();
+      valoresTemas = "";
+
+      dataInfo = {
+        id : '1jjv8q4jkoi1neqo0mlt4ip9b7',
+        idPais:idPais,idCont:idCont,
+        idDpto:idDpto,idMuni:idMuni,email:email,
+        nombre_remitente:nombre_remitente,apellidos_remitente:apellidos_remitente,
+        tipoDocumento:tipoDocumento,numIdentificacion:numIdentificacion,
+        direccion:direccion,telefono:telefono,tipoPoblacion:tipoPoblacion, medioRespuesta:medioRespuesta,
+        campo_asunto:campo_asunto , campo_comentario:campo_comentario, telefono_movil:telefono_movil,
+        grecaptcharesponse:grecaptcharesponse,
+        recaptcha_challenge_field:recaptcha_challenge_field,
+        captcha_valido:captcha_valido
+      };
+
+if (!$("#form-pqrs").valid() && tab=='#tab2'){
+          errorMsg = errorMsg + "<li>Información del solicitante</li>";
+          errField = true;
+        }
+
+
+
+	if(tab=="#tab1" || tab=="enviado" ){
+		
+
+
+		var countU = parseInt($("#countUsers").val());
+		var solicitante =false;
+	       	var titular =false;
+		var dataPersons={};
+		for(var i=1;i<=countU;i++){
+			try{
+				switch($("#person"+i+" .tipoRem").html()){
+				case "1":
+					solicitante=true;
+					titular=true;
+					break;
+				case "2":
+					solicitante=true;
+					break;
+				case "3":
+					titular=true;
+					break;
+
+				}
+				var fields=$("#person"+i+" span");
+				dataPersons['person'+i]={};
+				for(var j=0;j<fields.length;j++){
+					dataPersons['person'+i][fields[j].className.split(' ')[0]] = fields[j].textContent;
+
+				}
+			} catch (error) {
+			}
+		}
+				//console.log(dataPersons);
+		if(!solicitante || !titular){
+                  errorMsg = errorMsg + "<li>Debe tener al menos un solicitante o un apoderado</li>";
+                  errField = true
+		}
+	}
+          if (anonimo==0) {
+              if (tipoDocumento==0 && tab=="persona") {
+                  errorMsg = errorMsg + "<li>Tipo de identificación</li>";
+                  errField = true
+                           }
+              if (!nombre_remitente && tipoDocumento != 5 && tab=="persona") {
+                  errorMsg = errorMsg + "<li>Nombres</li>";
+                  errField = true
+                           }
+              if (!nombre_remitente && tipoDocumento == 5 && tab=="persona") {
+                  errorMsg = errorMsg + "<li>Razón Social</li>";
+                  errField = true
+                           }
+              if (!apellidos_remitente && tipoDocumento != 5 && tab=="persona") {
+                  errorMsg = errorMsg + "<li>Apellidos</li>";
+                  errField = true
+                           }
+              if ((!numIdentificacion || numIdentificacion.length > 12 || numIdentificacion.length < 1) && tab=="persona") {
+                  errorMsg = errorMsg + "<li>Número identificación</li>";
+                  errField = true
+                           }
+
+              if ($("#campo_mediorespuesta").val()==2 && !direccion && tab=="persona") {
+                  errorMsg = errorMsg + "<li>Si selecciono envio a dirección, debe proporcionarla</li>";
+                  errField = true
+                           } else if ($("#campo_mediorespuesta").val()==1 && (!email || !email_verifica || (email_verifica != email)) && tab=="persona") {
+                  errorMsg = errorMsg + "<li>Debe diligenciar el correo electrónico y la confirmación, deben ser el mismo</li>";
+                  errField = true
+                           } else if ($("#campo_mediorespuesta").val()==0 && tab=="persona") {
+                  errorMsg = errorMsg + "<li>Debe seleccionar un medio de respuesta</li>";
+                  errField = true
+                           }
+          } else {
+              if ($("#campo_mediorespuesta").val()==2 && !direccion && tab=="persona") {
+                  errorMsg = errorMsg + "<li>Si selecciono envio a dirección, debe proporcionarla</li>";
+                  errField = true
+                           } else if ($("#campo_mediorespuesta").val()==1 && (!email || !email_verifica || (email_verifica != email)) && tab=="persona") {
+                  errorMsg = errorMsg + "<li>Debe diligenciar el correo electrónico y la confirmación, deben ser el mismo</li>";
+                  errField = true
+                           } else if ($("#campo_mediorespuesta").val()==0 && tab=="persona") {
+                  errorMsg = errorMsg + "<li>Debe seleccionar un medio de respuesta</li>";
+                  errField = true
+                           }
+          }
+
+           if (errField==true) {
+               mensajeError(errorMsg);
+               return false;
+           } else if (tab=="enviado") {
+			   $("#envSolicitud").hide();
+				bootbox.confirm({
+					title: "<b>Confimación</b>",
+					message: "¿Está seguro de enviar la solicitud?",
+					size: 'small',
+					buttons: {
+						confirm: {
+							label: 'Si',
+							className: 'btn-default'
+						},
+						cancel: {
+							label: 'No',
+							className: 'btn-default'
+						}
+					},
+					callback: function (result) {						
+						if(result==true){
+							enviarFormulario(dataInfo,dataPersons);
+						}else{
+							$("#envSolicitud").show();
+						}
+					}
+				});			   
+           } else {
+               $("#alertError").hide();
+               return true;
+           }
+    }
+	
+	function enviarFormulario(dataInfo,dataPersons){
+		$( "#envSolicitud" ).hide();
+		   $( "#log" ).html( "<center><img src='../img/loading_16x16.gif' width='32px'></center>");
+		   var dataFrm = {};
+		   var elements = document.getElementById("form-pqrs").querySelectorAll( "input, select, textarea" );
+		   dataFrm["Temas"] = "- ";
+
+		   for ( var i = 0; i < elements.length; ++i ) {
+			   var element = elements[i];
+			   var name = element.name;
+			   var value = element.value;
+
+			   if ( name ) {
+				   // alert("name"+name+":"+value);
+				   dataFrm[ name ] = value;
+				   if (name.startsWith("tema_")) {
+					   dataFrm["Temas"] += $("#"+element.name+" option:selected").text() + " / ";
+				   }
+			   }
+		   }
+
+		   var request = $.ajax({
+				   url: "formulariotx.php",
+					   method: "POST",
+					   data: { dataInfo:dataInfo, dataFrm:dataFrm, dataPersons:dataPersons },
+					   dataType: "html"
+					   });
+		   request.done(function( msg ) {
+			   $( "#logFin" ).html( msg );
+				   $("#alertError").hide();
+		   });
+		   request.fail(function( jqXHR, textStatus ) {
+			   alert( "Request failed: " + textStatus );
+		   }); 
+	}
+	
+    function showAnonimo() {
+      esAnonimo = $("#chkAnonimo").val();
+      if (esAnonimo==1) {
+        // alert('Si usted opta por presentar su comunicación en forma anónima, no será posible que reciba de manera directa respuesta por parte de SUPERTRANSPORTE.
+        //$("#div_infPersonal").hide();
+        $('.div_infPersonal').hide();
+        $('.div_infPersonal').prop("disabled", true);
+        $('.div_infAnonimo').show();
+        cargarMediosRespuesta(esAnonimo, 1);
+      } else {
+        $('.div_infPersonal').show();
+        $('.div_infPersonal').prop("disabled", false);
+        $('.div_infAnonimo').hide();
+        cargarMediosRespuesta(esAnonimo, 1);
+      }
+    }
+
+    $(function($, undefined) {
+      cargarMediosRespuesta(false, 1);
+      showAnonimo();
+      cargarTipoPoblacion(null);
+    });
+
+    location.href='#tema_-1'
+  </script>
+
+  <!-- <div>
+    Array
+(
+    [digitosDependencia] => 3
+    [digitosSerie] => 2
+    [digitosSubSerie] => 2
+    [digitosConsExpe] => 5
+    [lonRadicado] => 14
+    [depeRadicaFormularioWeb] => 534
+    [usuaRecibeWeb] => 6320
+    [secRadicaFormularioWeb] => 534
+    [idFormulario] => c63f87f4d9aa4121f35b2b818a6868196ed6c5c6
+)
+1    <br>
+    ini session_id(): 1jjv8q4jkoi1neqo0mlt4ip9b7    <br>
+    datos de sesion: <br>
+    depeCodiAsigna: <br>
+    usuaCodiAsigna:   </div> -->
+</body>
+</html>

@@ -1,0 +1,137 @@
+﻿
+Deprecated: Methods with the same name as their class will not be constructors in a future version of PHP; Param_admin has a deprecated constructor in /var/www/html/argogpl/class_control/Param_admin.php on line 4
+
+Notice: Constant FPDF_FONTPATH already defined in /var/www/html/argogpl/fpdf182/html2pdf.php on line 6
+
+Notice: Constant ADODB_FETCH_ASSOC already defined in /var/www/html/argogpl/adodb/adodb.inc.php on line 108
+
+Notice: Constant SMARTY_DIR already defined in /var/www/html/argogpl/config.php on line 34
+
+Notice: Constant SMARTY_LIBRARY already defined in /var/www/html/argogpl/config.php on line 35
+
+Notice: Undefined index: HTTP_X_FORWARDED_FOR in /var/www/html/argogpl/adodb/adodb.inc.php on line 855
+
+Notice: Undefined index: HTTP_CLIENT_IP in /var/www/html/argogpl/adodb/adodb.inc.php on line 857
+
+Notice: Undefined index: REMOTE_ADDR in /var/www/html/argogpl/adodb/adodb.inc.php on line 860
+
+Notice: Undefined variable: pos in /var/www/html/argogpl/adodb/adodb.inc.php on line 884
+
+Notice: Undefined index:  in /var/www/html/argogpl/adodb/adodb.inc.php on line 884
+
+Notice: Undefined variable: type in /var/www/html/argogpl/adodb/adodb.inc.php on line 889
+
+Notice: Undefined index: HTTP_X_FORWARDED_FOR in /var/www/html/argogpl/adodb/adodb.inc.php on line 855
+
+Notice: Undefined index: HTTP_CLIENT_IP in /var/www/html/argogpl/adodb/adodb.inc.php on line 857
+
+Notice: Undefined index: REMOTE_ADDR in /var/www/html/argogpl/adodb/adodb.inc.php on line 860
+
+Notice: Undefined variable: pos in /var/www/html/argogpl/adodb/adodb.inc.php on line 884
+
+Notice: Undefined index:  in /var/www/html/argogpl/adodb/adodb.inc.php on line 884
+
+Notice: Undefined variable: type in /var/www/html/argogpl/adodb/adodb.inc.php on line 889
+-----
+(postgres7): select FK_USUA_LOGIN from MAIL_DESTINATARIOS WHERE FK_MAIL_ID=1 ORDER BY FK_MAIL_ID ASC
+-----
+-----
+(postgres7): SELECT TOP 1 DESTINATARIO 
+                       FROM radicado_from_mail where mail_id=1
+                       ORDER BY LOG_DATE DESC
+-----
+
+Warning: pg_exec(): Query failed: ERROR:  syntax error at or near "1"
+LINE 1: SELECT TOP 1 DESTINATARIO 
+                   ^ in /var/www/html/argogpl/adodb/drivers/adodb-postgres64.inc.php on line 689
+
+Deprecated: The each() function is deprecated. This message will be suppressed on further calls in /var/www/html/argogpl/adodb/adodb-error.inc.php on line 106
+-1: ERROR:  syntax error at or near "1"
+LINE 1: SELECT TOP 1 DESTINATARIO 
+                   ^
+
+Notice: Undefined variable: _SESSION in /var/www/html/argogpl/adodb/adodb.inc.php on line 3957
+			ADOConnection._Execute(SELECT TOP 1 DESTINATARIO 
+                       FROM radicado_..., false)% line  842, file: /var/www/html/argogpl/adodb/adodb.inc.php
+		ADOConnection.Execute(SELECT TOP 1 DESTINATARIO 
+                       FROM radicado_...)% line 1202, file: /var/www/html/argogpl/radiMail4_automatico/RadicarMail.class.php
+	RadicarMail.ultimoDestinatario(1)% line 1226, file: /var/www/html/argogpl/radiMail4_automatico/RadicarMail.class.php
+RadicarMail.getDestinatario(1)% line  143, file: /var/www/html/argogpl/radiMail4_automatico/RadicarMail.class.php
+RadicarMail.getListMailRadica()% line   18, file: /var/www/html/argogpl/radiMail4_automatico/readmail.php
+
+Notice: Trying to get property 'EOF' of non-object in /var/www/html/argogpl/radiMail4_automatico/RadicarMail.class.php on line 1204
+
+Notice: Trying to get property 'fields' of non-object in /var/www/html/argogpl/radiMail4_automatico/RadicarMail.class.php on line 1204
+
+Notice: Undefined index: HTTP_X_FORWARDED_FOR in /var/www/html/argogpl/adodb/adodb.inc.php on line 855
+
+Notice: Undefined index: HTTP_CLIENT_IP in /var/www/html/argogpl/adodb/adodb.inc.php on line 857
+
+Notice: Undefined index: REMOTE_ADDR in /var/www/html/argogpl/adodb/adodb.inc.php on line 860
+
+Notice: Undefined variable: pos in /var/www/html/argogpl/adodb/adodb.inc.php on line 884
+
+Notice: Undefined index:  in /var/www/html/argogpl/adodb/adodb.inc.php on line 884
+
+Notice: Undefined variable: type in /var/www/html/argogpl/adodb/adodb.inc.php on line 889
+
+Notice: Undefined index: HTTP_X_FORWARDED_FOR in /var/www/html/argogpl/adodb/adodb.inc.php on line 855
+
+Notice: Undefined index: HTTP_CLIENT_IP in /var/www/html/argogpl/adodb/adodb.inc.php on line 857
+
+Notice: Undefined index: REMOTE_ADDR in /var/www/html/argogpl/adodb/adodb.inc.php on line 860
+
+Notice: Undefined variable: pos in /var/www/html/argogpl/adodb/adodb.inc.php on line 884
+
+Notice: Undefined index:  in /var/www/html/argogpl/adodb/adodb.inc.php on line 884
+
+Notice: Undefined variable: type in /var/www/html/argogpl/adodb/adodb.inc.php on line 889
+-----
+(postgres7): select
+              nit_de_la_empresa as SGD_DIR_DOC, 
+              nombre_de_la_empresa as SGD_DIR_NOMREMDES, 
+              nombre_de_la_empresa as SGD_DIR_NOMBRE, 
+              direccion as SGD_DIR_DIRECCION, 
+              telefono_1 as SGD_DIR_TELEFONO, 
+              email as SGD_DIR_MAIL, 
+              id_cont as ID_CONT, 
+              id_pais AS ID_PAIS, 
+              codigo_del_departamento as DPTO_CODI,            
+              codigo_del_municipio as MUNI_CODI, 
+              0 as SGD_SEC_CODIGO, 
+              1 AS SGD_DIR_TIPO, 
+              tipo_documento AS SGD_DIR_TDOC
+              from bodega_empresas where email='no-reply@microsoft.com'
+-----
+
+Warning: pg_exec(): Query failed: ERROR:  column "tipo_documento" does not exist
+LINE 14:               tipo_documento AS SGD_DIR_TDOC
+                       ^ in /var/www/html/argogpl/adodb/drivers/adodb-postgres64.inc.php on line 689
+-1: ERROR:  column "tipo_documento" does not exist
+LINE 14:               tipo_documento AS SGD_DIR_TDOC
+                       ^
+
+Notice: Undefined variable: _SESSION in /var/www/html/argogpl/adodb/adodb.inc.php on line 3957
+		ADOConnection._Execute(select
+              nit_de_la_empresa as SGD_DIR_DOC,
+         ..., false)% line  842, file: /var/www/html/argogpl/adodb/adodb.inc.php
+	ADOConnection.Execute(select
+              nit_de_la_empresa as SGD_DIR_DOC,
+         ...)% line  958, file: /var/www/html/argogpl/radiMail4_automatico/RadicarMail.class.php
+RadicarMail.buscarEntidades(no-reply@microsoft.com)% line  289, file: /var/www/html/argogpl/radiMail4_automatico/RadicarMail.class.php
+RadicarMail.getInfoDestinatario(Object:ReadMail, )% line  124, file: /var/www/html/argogpl/radiMail4_automatico/readmail.php
+
+Notice: Trying to get property 'EOF' of non-object in /var/www/html/argogpl/radiMail4_automatico/RadicarMail.class.php on line 959
+
+Notice: Trying to get property 'fields' of non-object in /var/www/html/argogpl/radiMail4_automatico/RadicarMail.class.php on line 960
+
+Warning: Invalid argument supplied for foreach() in /var/www/html/argogpl/radiMail4_automatico/RadicarMail.class.php on line 960
+
+Notice: Trying to get property 'fields' of non-object in /var/www/html/argogpl/radiMail4_automatico/RadicarMail.class.php on line 963
+
+Fatal error: Uncaught Error: Call to a member function MoveNext() on bool in /var/www/html/argogpl/radiMail4_automatico/RadicarMail.class.php:964
+Stack trace:
+#0 /var/www/html/argogpl/radiMail4_automatico/RadicarMail.class.php(289): RadicarMail->buscarEntidades('no-reply@micros...')
+#1 /var/www/html/argogpl/radiMail4_automatico/readmail.php(124): RadicarMail->getInfoDestinatario(Object(ReadMail), '')
+#2 {main}
+  thrown in /var/www/html/argogpl/radiMail4_automatico/RadicarMail.class.php on line 964

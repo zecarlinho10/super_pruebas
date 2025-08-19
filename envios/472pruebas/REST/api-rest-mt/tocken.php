@@ -1,0 +1,7 @@
+<?php
+
+function getToken(){
+	$tockenSuper="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MCwidXNlcm5hbWUiOiJBTkRFUyIsInBhc3N3b3JkIjoiYjA3MjliNDZhNjVkYWE3OWViODRlMWUwODY2NDM2ZGQ1MGQzYmExMjkwN2JhZWY5Yjk4ZjI1ZWRhYzRjZWFhNCIsImV4cCI6MTY5MjQwNDcxOX0.LSbJfgUjJfDT7WF0LfTpHDexW9pCJyxQ2k4vmDzjV10";
+	return $tockenSuper;
+}
+?>

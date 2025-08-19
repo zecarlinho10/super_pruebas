@@ -1,0 +1,62 @@
+<?$ruta_raiz="../.."?>
+<html>
+<head>
+<title>Sticker web</title>
+<link rel="stylesheet" href="estilo_imprimir.css" TYPE="text/css" MEDIA="print">
+<style type="text/css">
+
+body {
+    margin-bottom:0;
+    margin-left:0;
+    margin-right:0;
+    margin-top:0;
+    padding-bottom:0;
+    padding-left:0;
+    padding-right:0;
+    padding-top:0
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+span{
+    font-size:   15px;
+    line-height: 15px;
+    clear:       both;
+}
+h3,p{
+    margin: 0px;
+}
+td{
+    width:auto;
+}
+
+</style>
+</head>
+<?
+$noRad = $_REQUEST['nurad'];
+?>
+<body topmargin="5" leftmargin="0">
+    <table width="400px" cellpadding="0" cellspacing="0" onload="window.print()">
+        <tr>
+            <td  align=left width="300px">
+	    	<table width="100%">
+			</tr>
+			<tr>
+				<td width="80%"><center><span style="font-size: 28;letter-spacing: 0pt ;font-family: 'Free 3 of 9'" ><?=$noExpBarras?><span></center></td></tr>
+				<tr>
+		</table>
+                <p><span><b> No: <?=$numExp?> </b></span></p>
+                <p><span><b>Fecha: <?=$fecha?> </b></span></p>
+	        <p><span><b>No Folios: <?=utf8_encode($numFoliosExp)?> Paginas </b></span></p>
+                <p><span><b>Serie: <?=utf8_encode($serie)?> </b></span></p>
+                <p><span><b>Subserie: <?=utf8_encode($subserie)?> </b></span></p>
+		<!--Falta incluir el destinatario--><br><br>
+                <p><center><b><?=$entidad_largo?></b></br>
+		<?=$entidad_dir?>, Tel: <?=$entidad_tel?>
+		</center></p>
+                <span  align="left"><b>
+                </span>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

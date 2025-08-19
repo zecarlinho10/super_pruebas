@@ -1,0 +1,18 @@
+# Use PHP5 Single php.ini as default
+#AddHandler application/x-httpd-php5s .php
+
+#<IfModule mod_rewrite.c>
+#RewriteEngine On
+#RewriteCond %{SCRIPT_FILENAME} !-d
+#RewriteCond %{SCRIPT_FILENAME} !-f
+
+
+#==================MODULES==================
+#RewriteRule ^([^/]*)$ index.php?controlador=$1&htacces=true [L]
+#RewriteRule ^([^/]*)/([^/]*)$ index.php?controlador=$1&accion=$2&htacces=true [L]
+#RewriteRule ^([^/]*)/([^/]*)/([^/]*)$ index.php?controlador=$1&accion=$2&opcion=$3&htacces=true [L]
+
+
+#RewriteRule ^([^/]*)$ index.php?controlador=$1 [L]
+#RewriteRule ^([^/]*)/sgd/([^/]*)$ /unity/index.php?controlador=$1&option=$2 [L]
+#RewriteRule ^([^/]*)/sgd/([^/]*)/([^/]*)$ /unity/index.php?controlador=$1&option=$2&param1=$3 [L]

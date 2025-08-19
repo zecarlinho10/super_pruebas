@@ -1,0 +1,38 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#header_tranfer{
+    background: #404040;
+    text-align: center;
+    color: beige;
+    margin-top: -10px;
+    height: 40px;
+}
+#header_tranfer > h1{
+    padding-top: 8px;
+}
+.label_table{
+    margin-left: 70%;
+    font-size: 15px;
+    
+}
+
+#form-body {
+    height: 200px;
+    margin-left: 50%;
+    
+}
+#form-body > div{
+    margin-top: 1px;
+}
+#form-body > button{
+    margin-top: 5px;
+}
+#head-table{
+    text-align: center;
+}
+
+
+
+

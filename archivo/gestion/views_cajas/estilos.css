@@ -1,0 +1,9 @@
+.tipocajas{
+    display: flex;
+    margin-left: 45%;
+    
+}
+
+.tipocajas > button{
+    margin-left: 20px;
+}

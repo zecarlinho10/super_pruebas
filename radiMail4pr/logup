@@ -1,0 +1,38 @@
+﻿*********************LECTURA DE TIMEOUT****6040
+********
+
+ section 1.1
+**********longitud del body******************************BODY NUEVAMENTE CON STRSTR***********Aqui va el asunto************string(28) "Cuenta de cobro mes de junio"
+*******************bool(true)
+-----
+(postgres7): select radi_nume_radi, mail_body, mail_state, mail_subject from radicado_from_mail where (mail_state>=1) and (mail_source='MariaLondono@supertransporte.gov.co' and mail_subject like '%Cuenta de cobro mes de junio%') order by log_date limit 6
+-----
+string(23) "2021534108571200001.eml"
+string(23) "2021534108571200001.eml"
+*comparando emls**
+string(40) "b68bab09f3a53017c5979df19ab423f343837419"
+Los tamaños son
+string(40) "2f435291915c516a4ff64e3ca41ed94bece8002b"
+bool(false)
+***TAMAÑO EML***********1551367string(23) "2021534109215200001.eml"
+string(23) "2021534109215200001.eml"
+*comparando emls**
+string(40) "b68bab09f3a53017c5979df19ab423f343837419"
+Los tamaños son
+string(40) "5587decfa9dae2b4eef6fb9c7808bcb140239d51"
+bool(false)
+***TAMAÑO EML***********1551367int(1551367)
+**************radCheck*********string(14) "20215341092152"
+string(12) "CLASIFICADOR"
+-----
+(postgres7): INSERT INTO SGD_AUDITORIA (FECHA,  USUA_DOC,  IP,  TIPO,  TABLA,  ISQL) VALUES ('1625958271',  '',  ' - ',  'u',  'ANEXOS', '2021-07-10 19:04:31> UPDATE ANEXOS SET ANEX_TAMANO=70493 WHERE ANEX_CODIGO=^2021534108571200002^')
+-----
+-----
+(postgres7): INSERT INTO SGD_AUDITORIA (FECHA,  USUA_DOC,  IP,  TIPO,  TABLA,  ISQL) VALUES ('1625958271',  '',  ' - ',  'u',  'ANEXOS', '2021-07-10 19:04:31> UPDATE ANEXOS SET ANEX_TAMANO=70493 WHERE ANEX_CODIGO=^2021534108571200002^')
+-----
+-----
+(postgres7): update anexos set ANEX_TAMANO=70493 where anex_codigo='2021534108571200002'
+-----
+20215341085712
+string(35) "MariaLondono@supertransporte.gov.co"
+***********POR AQUI VA EL CODIGO**********SE MUEVE EL RADICADO A LA BANDEJA RADICADOSAQUI SE ELIMINA DEFINITIVAMENTE******************SE CIERRA LA CONEXION

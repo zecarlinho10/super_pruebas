@@ -1,0 +1,6 @@
+.*
+log/*
+!log/.htaccess
+!.gitignore
+*.swp
+*.swo

@@ -1,0 +1,15 @@
+<?xml version='1.0'  encoding='UTF-8'?>
+<sgd>
+   <radicado>
+      <valor>FECHA_RADICACION</valor>
+   </radicado>
+   <radicado>
+      <valor>TIPO_DOCUMENTAL</valor>
+   </radicado>
+   <radicado>
+      <valor>COD_DEPE_RAD</valor>
+   </radicado>
+   <radicado>
+      <valor>DEPE_RADICADORA</valor>
+   </radicado>
+</sgd>

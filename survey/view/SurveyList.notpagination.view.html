@@ -1,0 +1,61 @@
+{include file='../template/header.tpl'}
+<div class="panel panel-primary">
+	<div class="panel-heading">
+		<div class="row">
+		    <div class="col-xs-12 col-md-8">
+		    	<h1>{$titulo}</h1>
+		    </div>
+		    <div class="col-xs-6 col-md-4">
+		    	<div style="padding-top:8px"> 
+		    		<a href="index.php?mod=survey&controlador=Survey&accion=newForm" class="btn btn-success"><i class="fa fa-plus" aria-hidden="true"></i> Nuevo formulario </a>
+		    	</div>
+		    </div>
+		</div>
+	</div>
+	<div class="panel-body">
+		{if $encuestas|is_array}
+		<table class ="table table-hover table-condensed">
+			<thead>
+				<tr>
+					<th class="alert alert-warning"><strong>acción</strong></th>
+					{foreach name=tituloencuesta from=$tituloencuesta item=titulo}
+						<th class="alert alert-warning"><strong>{$titulo}</strong></th>	
+					{/foreach}
+				</tr>
+			</thead>
+			{foreach name=encuestas item=encuesta key=key from=$encuestas }
+				<tr>
+					<td width="240px">
+						<div class="btn-group">
+						  	 <a class="btn btn-primary" href="index.php?mod=survey&controlador=FieldSurvey&accion=tolist&id={$encuesta.id}"><i class="fa fa-pencil-square" aria-hidden="true"></i></a>
+							<div class="btn-group">
+							  <button type="button" class="btn btn-default dropdown-toggle" data-toggle="dropdown">
+							    <i class="fa fa-plus-circle" aria-hidden="true"></i> <span class="caret"></span>
+							  </button>
+							  <ul class="dropdown-menu" role="menu">
+							    <li><a href="index.php?mod=survey&controlador=Survey&accion=editForm&id={$encuesta.id}"><i class="fa fa-pencil-square-o" aria-hidden="true"></i> Editar estudio</a></li>
+								<li><a href="index.php?mod=survey&controlador=FieldSurvey&accion=tolist&id={$encuesta.id}"><i class="fa fa-pencil-square" aria-hidden="true"></i> Editar preguntas</a></li>
+							   {* <li><a href="index.php?mod=survey&controlador=FieldSurvey&accion=listResponse&id={$encuesta.id}"><i class="fa fa-eye" aria-hidden="true"></i> Ver Respuestas </a></li> *} 
+							    <li class="divider"></li>
+							    <li><a href="index.php?mod=survey&controlador=Survey&accion=view&id={$encuesta.id}"><i class="fa fa-check-square-o" aria-hidden="true"></i> Diligenciar el estudio</a></li> 
+								<li class="divider"></li>
+							   {* <li><a target="_blank" href="public/index.php?estudio={$encuesta.id}"><i class="fa fa-share" aria-hidden="true"></i> Acceso público</a></li> *}
+								<li class="divider"></li>
+							    <li class="list-group-item-danger" ><a href="index.php?mod=survey&controlador=Survey&accion=delete&id={$encuesta.id}"><i class="fa fa-trash" aria-hidden="true"></i> Eliminar</a></li>
+							  </ul>
+							</div>
+						</div>
+					</td>
+					{foreach name=tituloencuesta from=$tituloencuesta item=titulo}
+						<td>{$encuesta.$titulo}</td>	
+					{/foreach}
+				</tr>
+			{/foreach}
+		</table>
+		{else}
+			<div class="alert alert-warning">No existen formulario , debe crear uno 		    	<div style="padding-top:8px"> 
+		    		<a href="index.php?mod=survey&controlador=Survey&accion=newForm" class="btn btn-success"><i class="fa fa-plus" aria-hidden="true"></i> Nuevo formulario </a>
+		    	</div> </div>
+		{/if}
+	</div>
+</div>

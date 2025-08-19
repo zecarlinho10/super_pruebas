@@ -1,0 +1,1219 @@
+﻿*********************LECTURA DE TIMEOUT****6029AQUI VA LA SECCION DEL CORREOint(1)
+***********Aqui va el asunto************string(36) "RV: Radicado de salida 2-2021-033962"
+*******************bool(true)
+array(4) {
+  [0]=>
+  string(0) ""
+  [1]=>
+  string(0) ""
+  [2]=>
+  string(48647) "Received: from BN6PR1001MB2081.namprd10.prod.outlook.com
+ (2603:10b6:405:2c::39) by BN0PR10MB5157.namprd10.prod.outlook.com with HTTPS;
+ Thu, 1 Jul 2021 00:23:24 +0000
+Received: from BN8PR10MB3570.namprd10.prod.outlook.com (2603:10b6:408:ae::12)
+ by BN6PR1001MB2081.namprd10.prod.outlook.com (2603:10b6:405:2c::39) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.4264.23; Thu, 1 Jul
+ 2021 00:23:21 +0000
+Received: from BN8PR10MB3570.namprd10.prod.outlook.com
+ ([fe80::6882:2a1d:2b6c:9c1a]) by BN8PR10MB3570.namprd10.prod.outlook.com
+ ([fe80::6882:2a1d:2b6c:9c1a%3]) with mapi id 15.20.4264.027; Thu, 1 Jul 2021
+ 00:23:21 +0000
+From: atencionciudadano <atencionciudadano@supertransporte.gov.co>
+To: Ventanilla Unica de Radicacion
+	<ventanillaunicaderadicacion@supertransporte.gov.co>
+Subject: RV: Radicado de salida 2-2021-033962
+Thread-Topic: Radicado de salida 2-2021-033962
+Thread-Index: AQHXbgm07+B/0skE/0KNjowsSaxEU6stQn7p
+Date: Wed, 30 Jun 2021 19:23:21 -0500
+Message-ID:
+	<BN8PR10MB3570AF601CE03EF26C7D275184009@BN8PR10MB3570.namprd10.prod.outlook.com>
+References:
+	<0102017a5f4e1dcd-618806e0-6848-4450-9710-7ef1da679457-000000@eu-west-1.amazonses.com>
+In-Reply-To:
+	<0102017a5f4e1dcd-618806e0-6848-4450-9710-7ef1da679457-000000@eu-west-1.amazonses.com>
+Accept-Language: es-CO, en-US
+Content-Language: es-CO
+X-MS-Exchange-Organization-AuthAs: Internal
+X-MS-Exchange-Organization-AuthMechanism: 04
+X-MS-Exchange-Organization-AuthSource: BN8PR10MB3570.namprd10.prod.outlook.com
+X-MS-Has-Attach: yes
+X-MS-Exchange-Organization-Network-Message-Id:
+	dad7bcf3-5a4c-4abc-4e37-08d93c266ed5
+X-MS-Exchange-Organization-SCL: -1
+X-MS-TNEF-Correlator:
+X-MS-Exchange-Organization-RecordReviewCfmType: 0
+x-ms-publictraffictype: Email
+x-ms-office365-filtering-correlation-id: dad7bcf3-5a4c-4abc-4e37-08d93c266ed5
+x-ms-traffictypediagnostic: BN6PR1001MB2081:
+x-microsoft-antispam: BCL:0;
+x-ms-exchange-transport-forked: True
+x-ms-exchange-crosstenant-network-message-id:
+	dad7bcf3-5a4c-4abc-4e37-08d93c266ed5
+x-ms-exchange-crosstenant-originalarrivaltime: 01 Jul 2021 00:23:21.4363 (UTC)
+x-ms-exchange-crosstenant-fromentityheader: Hosted
+x-ms-exchange-crosstenant-id: 02f338c2-5dfa-4ce9-9ed1-2e6f5524cc75
+x-ms-exchange-transport-crosstenantheadersstamped: BN6PR1001MB2081
+x-ms-exchange-crosstenant-authas: Internal
+x-ms-exchange-crosstenant-authsource: BN8PR10MB3570.namprd10.prod.outlook.com
+x-forefront-antispam-report:
+	CIP:255.255.255.255;CTRY:;LANG:es;SCL:-1;SRV:;IPV:NLI;SFV:SKI;H:BN8PR10MB3570.namprd10.prod.outlook.com;PTR:;CAT:NONE;SFS:;DIR:INB;
+authentication-results: supertransporte.gov.co; dkim=none (message not signed)
+ header.d=none;supertransporte.gov.co; dmarc=none action=none
+ header.from=supertransporte.gov.co;
+x-originating-ip: [186.155.151.91]
+x-ms-exchange-transport-endtoendlatency: 00:00:02.7940029
+x-ms-exchange-atpmessageproperties: SA
+x-ms-oob-tlc-oobclassifiers: OLM:989;
+x-ms-exchange-crosstenant-mailboxtype: HOSTED
+x-ms-exchange-crosstenant-userprincipalname:
+	TpMZ/W4Lkg7apZK4jFmBSNg86DTFH3vZEw4plUqoxtFoyO1S59erEv2V+6er0nFlZ+1+Gwzg0Nd2nvSF8r0m8XXxAzneH3EIY0PAANNPNdXCwjf1OuGyxTHLGSe3DY5felO5ir0WdPjDQz2TaJgMdA==
+x-ms-exchange-processed-by-bccfoldering: 15.20.4264.026
+x-ms-exchange-forwardingloop:
+	ventanillaunicaderadicacion@supertransporte.gov.co;02f338c2-5dfa-4ce9-9ed1-2e6f5524cc75
+x-ms-exchange-antispam-messagedata-chunkcount: 1
+x-ms-exchange-antispam-messagedata-0:
+	=?Windows-1252?Q?P7xxcMxiTy7Zry8xEYUigpQfqJXjx8UztAn/lGOxOVSXP1GDhxhyqYdi?=
+ =?Windows-1252?Q?KSmTKV/wTpDMTzNt1GavS95xmVcwUeroMJxRmHiC3W7U4m2bWbvloML/?=
+ =?Windows-1252?Q?8biLfunbCVAuZEG2e7JP0aKbNNsF3mifAuTbk0X5FUTNdLz4sZJU6LaN?=
+ =?Windows-1252?Q?pJpsInDjP0DKb/Do7eeerd5Ig8lBrSblp6QPCC7S5NwXLIYCcq8yPCig?=
+ =?Windows-1252?Q?ZYYO7TMj8XlVN28uuVmrpCCnYIXtkUzrnAstvsc9WD5DbRXl/180XEYE?=
+ =?Windows-1252?Q?PCPueeGBUE5y87vIDQ9mc93crLPATtw1a200ssik0e/E8C9KKhLLLKDP?=
+ =?Windows-1252?Q?r/WlRApIILfexf6ID7LfU9p8bQdOrFf8/P9RbneiKcUxTdzCTp6l2rHF?=
+ =?Windows-1252?Q?F9QNnZNMTdb856MiwVhyiTf5H3AjxhXNjGEEWKQbUgazVUx5yZv6ZmVm?=
+ =?Windows-1252?Q?H978hfGM8uuFn74zv4Amm0FeNazsh9BwoXv5CHC1xE3dELzqe50V3yY/?=
+ =?Windows-1252?Q?jdaBGMpkteaNGsTWseLabQYNMuH16TFAHPPBNLZp47VwnppTY32cVs9u?=
+ =?Windows-1252?Q?Xa6Pu1dJOqAolSZYEOCCH9dJm90vZNv3XN9X2sVon9S4s/ZPieaP3W5M?=
+ =?Windows-1252?Q?VkG0LXGd/4yCk8tQnFngtBThgB9ADhBgrWWpdNOnqUmCIpKDL/Zo5dvP?=
+ =?Windows-1252?Q?m0J16Gzc/pYP97W8/7PADzhrRpnZ7ZRfxbV2jrzsyWuDm0qnIBL6vlqD?=
+ =?Windows-1252?Q?Z41NItfcA1cW9BDYvoJ0DJ/UI3kJbTgHAGmXKEAPlk8NWg/8BFRNoIir?=
+ =?Windows-1252?Q?ruyWihTg2bH1hfViKV8ynIURUyXv1LXCOlvnvRvgPMn6bFUMTUUZf0ZM?=
+ =?Windows-1252?Q?WiYybMh8qejDPdR8/hYnTRV96TJEFMoXJGQTUCs7MinxhQPWOiJjvegv?=
+ =?Windows-1252?Q?TUDF5Ch5aSc9M3PcntKSIuxVW+Lpb7rtPUrNk6sPMrA8GPRXXmFlYcqQ?=
+ =?Windows-1252?Q?R9E9hdnxKD1HawI57aS4j7dRGLrKdXMsCecdtknRTZTSeUhBMr57ZqBr?=
+ =?Windows-1252?Q?hSg+s8zKy8rSUPZxWYdAqdO8H5VD2+R46syDbf2nAqw5R0YMvcc8W/cT?=
+ =?Windows-1252?Q?g/rwBIIhGXP2HiLWD+JcESANtT408B3XiWktCFbCmMqBeUaaP3yfUVLJ?=
+ =?Windows-1252?Q?t3GZISc8QVZEmOpB3JNe0k2D23S5F8ZkqQ/kcR3O7Sm8cvnkaUfiCWC7?=
+ =?Windows-1252?Q?KYWzl4o1eoF/ZjMruWNbEPsZgRbzY/DjvSadUWAg2e8tZFYB/sRSuOMS?=
+ =?Windows-1252?Q?m+I3her+nTHg5vQj1KmTZXzi02y/Hx0VavHDKE9dlxjoLZ55854cB3Zq?=
+ =?Windows-1252?Q?ec6F+wz6FvLAuLNunVg6sGcdavBu3TNHDI9ed9gYV2IZ+y+vDoJdVEg1?=
+X-Microsoft-Antispam-Mailbox-Delivery:
+	ucf:1;jmr:0;auth:0;dest:C;OFR:CustomRules;ENG:(750129)(520011016)(706158)(944506458)(944626604);
+X-Microsoft-Antispam-Message-Info:
+	C4t9pQ/evrNgopXUvZyBz5VtxNqKi/kPAMGwzMo+kCsvKpT7Hi/YkOX8KP8QRHUM3mQCIuaT3VkziwKrOwU1ezjpyCVr+cEfSq0/3k9sf+X36k4vMZTUxflXEyYXGfMpG6GmPYzDimXRo/7Wu3LPMvdoVp7oPRN+iPLOzT0AQUo66mlAYWuHRoBXF8TYLcO2iKAdJBpHyCi4yalno4FhlFkybA2R+rwoXBF3ynZGNHzF8WKM9TyxBWzuCgr5qmpgSxdzSQhZqXjikH5VhD2iiUwkA1wslJVvtk6nUV/1XSyL6UI8klxvL+dJmRgRvGrMwLlxZNCUPCP8pCD4oLkAuUUBLQN9gvw6+6UYSWUEhHBmbIWHRICDdKkUQks2/yeF1DdGiZBq1ZY7w23EijW1ME1SFNnifGRFSSV/7CldqHG+EAcaTu71WC78yODNFke/+2vXlbdPNxyJmVzIMnkhAa7J5sGdjrFkEZrftHkYWywOggsUdpr0qUBM9kyQTxKQQzCaIvE+yDjA0ZWIoH5uoVMH40TL6d79PO/Qw65slJ3wtqmZ/KEFEqugcuT01GkvAxJeIucV3Jdmch9Nj6KiH/r3YPky7RTroLPerIRmmrZ8xCv38JZGNN8mbeysuzd9I48oyYd/D7owMPI0+cdYIm5JJszf6bUzURk/Jg9Ormlafhoz5doAu1dcp/OCZd1yA2one1mOs+f0RTQ2WFLSW8PLBFA/02T6/nmtrvjW7jPxTmxucy/S4gQIbRc3aJZZImz41dJE36rC+TbTa6tmHm51OCQRDgkraQuFVbWmyjZ7y34uXHRGKDzoo3Du9DsGbwi49i93Tas+TUIqFJHX3Q==
+Content-Type: multipart/related;
+	boundary="_005_BN8PR10MB3570AF601CE03EF26C7D275184009BN8PR10MB3570namp_";
+	type="text/html"
+MIME-Version: 1.0
+
+--_005_BN8PR10MB3570AF601CE03EF26C7D275184009BN8PR10MB3570namp_
+Content-Type: text/html; charset="Windows-1252"
+Content-Transfer-Encoding: quoted-printable
+
+<html>
+<head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DWindows-1=
+252">
+<style type=3D"text/css" style=3D"display:none;"> P {margin-top:0;margin-bo=
+ttom:0;} </style>
+</head>
+<body dir=3D"ltr">
+<div style=3D"font-family: Calibri, Arial, Helvetica, sans-serif; font-size=
+: 12pt; color: rgb(0, 0, 0);">
+<br>
+</div>
+<div>
+<div style=3D"font-family: Calibri, Arial, Helvetica, sans-serif; font-size=
+: 12pt; color: rgb(0, 0, 0);">
+<br>
+</div>
+<div id=3D"Signature">
+<div>
+<div style=3D"font-family:Calibri,Arial,Helvetica,sans-serif; font-size:12p=
+t; color:rgb(0,0,0)">
+<span dir=3D"ltr" style=3D"box-sizing:border-box; font-family:&quot;Work Sa=
+ns&quot;,Arial,Helvetica,sans-serif; font-size:15px; letter-spacing:0.3px; =
+text-align:start; background-color:rgb(255,255,255)">Cordialmente,</span>
+<div dir=3D"ltr" style=3D"box-sizing:border-box; font-family:&quot;Work San=
+s&quot;,Arial,Helvetica,sans-serif; font-size:15px; letter-spacing:0.3px; t=
+ext-align:start; background-color:rgb(255,255,255)">
+&nbsp;</div>
+<div dir=3D"ltr" style=3D"box-sizing:border-box; font-family:&quot;Work San=
+s&quot;,Arial,Helvetica,sans-serif; font-size:15px; letter-spacing:0.3px; t=
+ext-align:start; background-color:rgb(255,255,255)">
+<table style=3D"box-sizing:border-box; max-width:100%; border-collapse:coll=
+apse; border-spacing:0px">
+<tbody style=3D"box-sizing:border-box">
+<tr style=3D"box-sizing:border-box">
+<td style=3D"box-sizing:border-box; border-color:rgb(224,222,222)">
+<p style=3D"box-sizing:border-box; margin:0px 0px 20px"><b style=3D"box-siz=
+ing:border-box"><img tabindex=3D"0" style=3D"box-sizing:border-box; border-=
+style:none; vertical-align:top; max-width:100%; height:auto"><img alt=3D"" =
+width=3D"313" height=3D"207" style=3D"box-sizing:border-box; border-style:n=
+one; vertical-align:top; max-width:100%; height:auto" src=3D"https://www.su=
+pertransporte.gov.co/wp-content/uploads/2021/01/logo-30-anos_1.png"></b></p=
+>
+</td>
+<td style=3D"box-sizing:border-box; border-color:rgb(224,222,222)">
+<table style=3D"box-sizing:border-box; max-width:100%; border-collapse:coll=
+apse">
+<tbody style=3D"box-sizing:border-box">
+<tr style=3D"box-sizing:border-box">
+<td style=3D"box-sizing:border-box; border-color:rgb(224,222,222)">
+<div style=3D"box-sizing:border-box"><span style=3D"box-sizing:border-box; =
+font-family:georgia,palatino,serif; color:rgb(15,80,118)"><span style=3D"fo=
+nt-size:16px; box-sizing:border-box">&nbsp;</span><span style=3D"box-sizing=
+:border-box; font-size:22px">Grupo de Atenci=F3n
+ al Ciudadano</span></span></div>
+<div style=3D"box-sizing:border-box">&nbsp;</div>
+</td>
+</tr>
+<tr style=3D"box-sizing:border-box">
+<td style=3D"box-sizing:border-box; border-color:rgb(224,222,222)">
+<div style=3D"box-sizing:border-box"><span style=3D"box-sizing:border-box; =
+font-family:georgia,palatino,serif; font-size:14px"><img class=3D"EmojiInse=
+rt" width=3D"29" height=3D"29" style=3D"box-sizing:border-box; border-style=
+:none; vertical-align:top; max-width:100%; height:auto" data-outlook-trace=
+=3D"F:1|T:1" src=3D"cid:f957b5af-0fa2-436c-af05-22806cc32e58">&nbsp;&nbsp;<=
+span style=3D"box-sizing:border-box; color:rgb(15,80,118)">Diagonal
+ 25 G No 95 a =96 85</span></span></div>
+<div style=3D"box-sizing:border-box"><span style=3D"box-sizing:border-box; =
+color:rgb(15,80,118); font-family:georgia,palatino,serif; font-size:14px"><=
+img class=3D"EmojiInsert" width=3D"29" height=3D"29" style=3D"box-sizing:bo=
+rder-box; border-style:none; vertical-align:top; max-width:100%; height:aut=
+o" data-outlook-trace=3D"F:1|T:1" src=3D"cid:51543c1d-d13f-476b-8c79-eb96e7=
+5560e8"><span>&nbsp;</span>+57
+ (1) 3526700&nbsp;</span></div>
+<div style=3D"box-sizing:border-box"><span style=3D"box-sizing:border-box; =
+color:rgb(15,80,118); font-family:georgia,palatino,serif; font-size:14px"><=
+img class=3D"EmojiInsert" width=3D"29" height=3D"29" style=3D"box-sizing:bo=
+rder-box; border-style:none; vertical-align:top; max-width:100%; height:aut=
+o" data-outlook-trace=3D"F:1|T:1" src=3D"cid:b41609c9-0381-4cde-bd29-43b7a0=
+c004f3">&nbsp;atencionciudadano@supertransporte.gov.co</span></div>
+<span style=3D"box-sizing:border-box"><span style=3D"box-sizing:border-box;=
+ color:rgb(15,80,118); font-family:georgia,palatino,serif; font-size:14px">=
+<a href=3D"https://www.supertransporte.gov.co/" style=3D"box-sizing:border-=
+box"><img class=3D"EmojiInsert" width=3D"29" height=3D"29" style=3D"box-siz=
+ing:border-box; border-style:none; vertical-align:top; max-width:100%; heig=
+ht:auto" data-outlook-trace=3D"F:1|T:1" src=3D"cid:7253b168-1282-4e3e-b7a5-=
+772b2f53e74a"></a>&nbsp;<a title=3D"Acceder a la p=E1gina" href=3D"https://=
+www.supertransporte.gov.co/" target=3D"_blank" rel=3D"noopener" style=3D"bo=
+x-sizing:border-box">www.supertransporte.gov.co</a></span></span></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<br>
+</div>
+</div>
+</div>
+</div>
+<div>
+<div id=3D"appendonsend"></div>
+<hr tabindex=3D"-1" style=3D"display:inline-block; width:98%">
+<div id=3D"divRplyFwdMsg" dir=3D"ltr"><font face=3D"Calibri, sans-serif" co=
+lor=3D"#000000" style=3D"font-size:11pt"><b>De:</b> correocertificado@minha=
+cienda.gov.co &lt;correocertificado@minhacienda.gov.co&gt;<br>
+<b>Enviado:</b> mi=E9rcoles, 30 de junio de 2021 6:43 p. m.<br>
+<b>Para:</b> atencionciudadano &lt;atencionciudadano@supertransporte.gov.co=
+&gt;<br>
+<b>Asunto:</b> Radicado de salida 2-2021-033962</font>
+<div>&nbsp;</div>
+</div>
+<div style=3D"font-family:verdana,arial,sans-serif; font-size:9pt">
+<div id=3D"x_cabecera" style=3D"overflow: visible; height: 65px; padding-to=
+p: 5px; padding-left: 30px;display:block">
+<img alt=3D"MHCP" style=3D"float:left; margin:10px; height:54px" src=3D"htt=
+ps://www.esignabox.com//detectRemoteAccess?d49a19dee30b572f127760aed6c562aa=
+290d340b0c449898f97e0b2c99758ead">
+<img alt=3D"MHCP" style=3D"float:right; margin:10px; height:54px" src=3D"ht=
+tps://www.esignabox.com/images/clients/mhcp.png">
+<div id=3D"x_tituloDiv" style=3D"vertical-align: middle; float: left; margi=
+n-left: 10px;">
+<h2 id=3D"x_title" style=3D"color: gray; font-family: Verdana, sans-serif; =
+font-size: 20px;">
+Sistema de comunicaciones de <br>
+Ministerio de Hacienda y Cr=E9dito P=FAblico</h2>
+</div>
+</div>
+<div id=3D"x_cuerpo" class=3D"x_mailFont" style=3D"margin-left: 5px; margin=
+-top: 10px; margin-bottom: 10px;color: rgb(51, 51, 51); font-family: Verdan=
+a, sans-serif; font-size: 14px;background-color:#F6F6F6; border:1px solid #=
+F0F0F0">
+<div id=3D"x_pMain" style=3D"margin-top: 25px; padding: 6px 6px 6px 30px;">
+<p><b>correocertificado@minhacienda.gov.co</b> con n=FAmero de identificaci=
+=F3n <b>8999990902</b> le ha enviado un mensaje a trav=E9s del
+<b>sistema Integrado Electr=F3nico Documental.</b></p>
+</div>
+<div id=3D"x_pOthers" style=3D"padding: 6px 6px 6px 30px;">
+<p>Para acceder al contenido de la comunicaci=F3n siga el siguiente enlace:=
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a rel=3D"notrack" href=3D"https://www.esignabox.c=
+om/?locale=3Des&amp;com=3Dsignboxco&amp;action=3Daccess&amp;Hash=3Dd49a19de=
+e30b572f127760aed6c562aa290d340b0c449898f97e0b2c99758ead&amp;cypherTarget=
+=3D">
+https://www.esignabox.com/?locale=3Des&amp;com=3Dsignboxco&amp;action=3Dacc=
+ess&amp;Hash=3Dd49a19dee30b572f127760aed6c562aa290d340b0c449898f97e0b2c9975=
+8ead&amp;cypherTarget=3D</a>
+</p>
+<br>
+<br>
+<p style=3D"font-size:8pt">Puede acceder tambi=E9n descargando la <a href=
+=3D"https://itunes.apple.com/app/apple-store/id863039031?pt=3D932585&amp;ct=
+=3Dweb_esignabox&amp;mt=3D8">
+aplicaci=F3n para IOS</a> y pulsando en <a rel=3D"notrack" href=3D"">este e=
+nlace.</a> </p>
+<p style=3D"font-size:8pt">Puede acceder tambi=E9n descargando la <a href=
+=3D"https://play.google.com/store/apps/details?id=3Dcom.indenova.esigna.mob=
+ile.box&amp;referrer=3Dutm_source%3Dindenova%26utm_medium%3Dweb%26utm_campa=
+ign%3Designabox">
+aplicaci=F3n para Android</a> y pulsando en <a rel=3D"notrack" href=3D"http=
+s://www.esignabox.com/?locale=3Des&amp;com=3Dsignboxco&amp;action=3Daccess&=
+amp;Hash=3Dd49a19dee30b572f127760aed6c562aa290d340b0c449898f97e0b2c99758ead=
+&amp;cypherTarget=3D">
+este enlace.</a> </p>
+<br>
+<p>Gracias por utilizar nuestros servicios</p>
+<p>Cordialmente<br>
+<b>MINISTERIO DE HACIENDA Y CR=C9DITO P=DABLICO<b></b></b></p>
+</div>
+<b><b><br>
+</b></b></div>
+<div id=3D"x_pFooter" style=3D"border-top: 1px dashed rgb(204, 204, 204); b=
+order-bottom: 1px dashed rgb(204, 204, 204); color: rgb(85, 85, 85); font-f=
+amily: Verdana, sans-serif; font-size: 12px; padding: 6px 6px 6px 30px;">
+<p><b><b>Este correo ha sido enviado autom=E1ticamente. Por favor, no respo=
+nda a este correo.</b></b></p>
+<p><b><b>Puede obtener m=E1s informaci=F3n sobre este servicio y otros ofre=
+cidos en la p=E1gina de eSignaBox
+<a rel=3D"notrack" href=3D"https://www.esignabox.com/?com=3Dsignboxco">http=
+s://www.esignabox.com/?com=3Dsignboxco</a></b></b></p>
+</div>
+<div id=3D"x_pFooter" style=3D"border-top: 1px dashed rgb(204, 204, 204); b=
+order-bottom: 1px dashed rgb(204, 204, 204); color: rgb(85, 85, 85); font-f=
+amily: Verdana, sans-serif; font-size: 12px; padding: 6px 6px 6px 30px;">
+<p style=3D"font-size:8pt; font-style:italic; color:#888"><b><b>Para su con=
+cocimiento:
+<br>
+Si pulsa en el link, antes de ver la informaci=F3n enviada, se le solicitar=
+=E1 una aceptaci=F3n de condiciones que pasamos a resumirle.
+<br>
+Ha recibido este correo debido a que correocertificado@minhacienda.gov.co h=
+a solicitado enviarle informaci=F3n.
+<br>
+Los datos personales aportados se emplear=E1n =FAnicamente para poder lleva=
+r a cabo los servicios de comunicaci=F3n contratados por correocertificado@=
+minhacienda.gov.co y cumplir con las necesidades legales del servicio.
+<br>
+Sus datos se guardar=E1n durante un periodo de 5 a=F1os. <br>
+Puede ejercer sus derechos de acceso, revocaci=F3n, cancelaci=F3n, olvido y=
+ limitaci=F3n, enviando un correo a lopd@indenova.com
+<br>
+eSignaBox usa cookies de seguimiento de Google Analytics para mejorar la ex=
+periencia de usuario. No recabamos datos personales con Google Analytics.
+<br>
+Para m=E1s informaci=F3n, puede ver las condiciones en el siguiente enlace:=
+ <a rel=3D"notrack" href=3D"https://www.esignabox.com/Documents/es/CCGG_eSi=
+gnaBox.html">
+https://www.esignabox.com/Documents/es/CCGG_eSignaBox.html</a> </b></b></p>
+</div>
+<b><b><a href=3D"https://www.esignabox.com/?com=3Dsignboxco?locale=3Des#lop=
+dlogin" style=3D"color:#FFFFFF">Unsubscribe</a>
+</b></b>La informaci=F3n contenida en este mensaje, y sus anexos, tiene car=
+=E1cter confidencial y esta dirigida =FAnicamente al destinatario de la mis=
+ma y solo podr=E1 ser usada por este. Si el lector de este mensaje no es el=
+ destinatario del mismo, se le notifica
+ que cualquier copia o distribuci=F3n de este se encuentra totalmente prohi=
+bida. Si usted ha recibido este mensaje por error, por favor notifique inme=
+diatamente al remitente por este mismo medio y borre el mensaje de su siste=
+ma. Las opiniones que contenga este
+ mensaje son exclusivas de su autor y no necesariamente representan la opin=
+i=F3n oficial de la Superintendencia de Transporte. The information contain=
+ed in this message and in any electronic files annexed thereto is confident=
+ial, and is intended for the use of
+ the individual or entity to which it is addressed. If the reader of this m=
+essage is not the intended recipient, you are hereby notified that retentio=
+n, dissemination, distribution or copying of this e-mail is strictly prohib=
+ited. If you received this e-mail
+ in error, please notify the sender immediately and destroy the original. A=
+ny opinions contained in this message are exclusive of its author and not n=
+ecessarily represent the official position of superintendence of Transporta=
+tion.
+</div>
+</div>
+La informaci=F3n contenida en este mensaje, y sus anexos, tiene car=E1cter =
+confidencial y esta dirigida =FAnicamente al destinatario de la misma y sol=
+o podr=E1 ser usada por este. Si el lector de este mensaje no es el destina=
+tario del mismo, se le notifica que cualquier
+ copia o distribuci=F3n de este se encuentra totalmente prohibida. Si usted=
+ ha recibido este mensaje por error, por favor notifique inmediatamente al =
+remitente por este mismo medio y borre el mensaje de su sistema. Las opinio=
+nes que contenga este mensaje son
+ exclusivas de su autor y no necesariamente representan la opini=F3n oficia=
+l de la Superintendencia de Transporte. The information contained in this m=
+essage and in any electronic files annexed thereto is confidential, and is =
+intended for the use of the individual
+ or entity to which it is addressed. If the reader of this message is not t=
+he intended recipient, you are hereby notified that retention, disseminatio=
+n, distribution or copying of this e-mail is strictly prohibited. If you re=
+ceived this e-mail in error, please
+ notify the sender immediately and destroy the original. Any opinions conta=
+ined in this message are exclusive of its author and not necessarily repres=
+ent the official position of superintendence of Transportation.
+</body>
+</html>
+
+--_005_BN8PR10MB3570AF601CE03EF26C7D275184009BN8PR10MB3570namp_
+Content-Type: image/png; name="Outlook-tdsi3o02.png"
+Content-Description: Outlook-tdsi3o02.png
+Content-Disposition: inline; filename="Outlook-tdsi3o02.png"; size=5955;
+	creation-date="Thu, 01 Jul 2021 00:23:21 GMT";
+	modification-date="Thu, 01 Jul 2021 00:23:21 GMT"
+Content-ID: <f957b5af-0fa2-436c-af05-22806cc32e58>
+Content-Transfer-Encoding: base64
+
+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
+4OXDVrfmfwGu9r+CAmrzkQAAAABJRU5ErkJggg==
+
+--_005_BN8PR10MB3570AF601CE03EF26C7D275184009BN8PR10MB3570namp_
+Content-Type: image/png; name="Outlook-tl3or2zo.png"
+Content-Description: Outlook-tl3or2zo.png
+Content-Disposition: inline; filename="Outlook-tl3or2zo.png"; size=4479;
+	creation-date="Thu, 01 Jul 2021 00:23:21 GMT";
+	modification-date="Thu, 01 Jul 2021 00:23:21 GMT"
+Content-ID: <51543c1d-d13f-476b-8c79-eb96e75560e8>
+Content-Transfer-Encoding: base64
+
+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
+
+--_005_BN8PR10MB3570AF601CE03EF26C7D275184009BN8PR10MB3570namp_
+Content-Type: image/png; name="Outlook-zj0qgeb3.png"
+Content-Description: Outlook-zj0qgeb3.png
+Content-Disposition: inline; filename="Outlook-zj0qgeb3.png"; size=4397;
+	creation-date="Thu, 01 Jul 2021 00:23:21 GMT";
+	modification-date="Thu, 01 Jul 2021 00:23:21 GMT"
+Content-ID: <b41609c9-0381-4cde-bd29-43b7a0c004f3>
+Content-Transfer-Encoding: base64
+
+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
+AElFTkSuQmCC
+
+--_005_BN8PR10MB3570AF601CE03EF26C7D275184009BN8PR10MB3570namp_
+Content-Type: image/png; name="Outlook-w3crbxdf.png"
+Content-Description: Outlook-w3crbxdf.png
+Content-Disposition: inline; filename="Outlook-w3crbxdf.png"; size=6102;
+	creation-date="Thu, 01 Jul 2021 00:23:21 GMT";
+	modification-date="Thu, 01 Jul 2021 00:23:21 GMT"
+Content-ID: <7253b168-1282-4e3e-b7a5-772b2f53e74a>
+Content-Transfer-Encoding: base64
+
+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
+rkJggg==
+
+--_005_BN8PR10MB3570AF601CE03EF26C7D275184009BN8PR10MB3570namp_--
+"
+  [3]=>
+  int(48647)
+}
+int(48647)
+string(40) "atencionciudadano@supertransporte.gov.co"
+string(26) "vur@supertransporte.gov.co"
+string(12) "CLASIFICADOR"
+****HIZO UN RADICADO*******AVANZO OTRO POCO***string(12) "CLASIFICADOR"
+***********ACTUALIZANDO PERSISTENCIA EML*************01-07-2021 (08:31:55) Éxito: Se creó correctamente el radicado 20215341065332 del correo vur@supertransporte.gov.co mensaje numero 1
+29string(12) "CLASIFICADOR"
+4string(12) "CLASIFICADOR"
+3-----
+(postgres7): INSERT INTO SGD_AUDITORIA (FECHA,  USUA_DOC,  IP,  TIPO,  TABLA,  ISQL) VALUES ('1625142715',  '9999999',  ' - ',  'i',  '', '2021-07-01 08:31:55> INSERT INTO
+                                      ANEXOS
+                                      (ANEX_CODIGO, 
+                                      ANEX_RADI_NUME, 
+                                      ANEX_TIPO, 
+                                      ANEX_TAMANO, 
+                                      ANEX_SOLO_LECT, 
+                                      ANEX_CREADOR, 
+                                      ANEX_DESC, 
+                                      ANEX_NUMERO, 
+                                      ANEX_NOMB_ARCHIVO, 
+                                      ANEX_ESTADO, 
+                                      SGD_REM_DESTINO, 
+                                      ANEX_FECH_ANEX, 
+                                      ANEX_BORRADO)
+                                  VALUES
+                                      (^2021534106533200003^, 
+                                      20215341065332, 
+                                      17, 
+                                      5614, 
+                                      ^N^, 
+                                      ^CLASIFICADOR^, 
+                                      ^ADJUNTO A CORREO ELECTR&OACUTE;NICO: OUTLOOK-TDSI3O02.PNG^
+                                      , 3
+                                      , ^2021534106533200003.PNG^
+                                      , 0
+                                      , 1
+                                      , (CURRENT_TIMESTAMP+INTERVAL^0 DAYS^)
+                                      , ^N^)')
+-----
+-----
+(postgres7): INSERT INTO SGD_AUDITORIA (FECHA,  USUA_DOC,  IP,  TIPO,  TABLA,  ISQL) VALUES ('1625142715',  '9999999',  ' - ',  'i',  '', '2021-07-01 08:31:55> INSERT INTO
+                                      ANEXOS
+                                      (ANEX_CODIGO, 
+                                      ANEX_RADI_NUME, 
+                                      ANEX_TIPO, 
+                                      ANEX_TAMANO, 
+                                      ANEX_SOLO_LECT, 
+                                      ANEX_CREADOR, 
+                                      ANEX_DESC, 
+                                      ANEX_NUMERO, 
+                                      ANEX_NOMB_ARCHIVO, 
+                                      ANEX_ESTADO, 
+                                      SGD_REM_DESTINO, 
+                                      ANEX_FECH_ANEX, 
+                                      ANEX_BORRADO)
+                                  VALUES
+                                      (^2021534106533200003^, 
+                                      20215341065332, 
+                                      17, 
+                                      5614, 
+                                      ^N^, 
+                                      ^CLASIFICADOR^, 
+                                      ^ADJUNTO A CORREO ELECTR&OACUTE;NICO: OUTLOOK-TDSI3O02.PNG^
+                                      , 3
+                                      , ^2021534106533200003.PNG^
+                                      , 0
+                                      , 1
+                                      , (CURRENT_TIMESTAMP+INTERVAL^0 DAYS^)
+                                      , ^N^)')
+-----
+-----
+(postgres7): INSERT INTO
+                                      ANEXOS
+                                      (ANEX_CODIGO, 
+                                      ANEX_RADI_NUME, 
+                                      ANEX_TIPO, 
+                                      ANEX_TAMANO, 
+                                      ANEX_SOLO_LECT, 
+                                      ANEX_CREADOR, 
+                                      ANEX_DESC, 
+                                      ANEX_NUMERO, 
+                                      ANEX_NOMB_ARCHIVO, 
+                                      ANEX_ESTADO, 
+                                      SGD_REM_DESTINO, 
+                                      ANEX_FECH_ANEX, 
+                                      ANEX_BORRADO)
+                                  VALUES
+                                      ('2021534106533200003', 
+                                      20215341065332, 
+                                      17, 
+                                      5614, 
+                                      'n', 
+                                      'CLASIFICADOR', 
+                                      'Adjunto a correo electr&oacute;nico: Outlook-tdsi3o02.png'
+                                      , 3
+                                      , '2021534106533200003.png'
+                                      , 0
+                                      , 1
+                                      , (CURRENT_TIMESTAMP+interval'0 days')
+                                      , 'N')
+-----
+-----
+(postgres7): SELECT MAX(ANEX_NUMERO) AS NUM_ANEX FROM ANEXOS WHERE ANEX_RADI_NUME = 20215341065332
+-----
+4-----
+(postgres7): SELECT ANEX_TIPO_CODI FROM ANEXOS_TIPO WHERE ANEX_TIPO_EXT='png'
+-----
+-----
+(postgres7): INSERT INTO SGD_AUDITORIA (FECHA,  USUA_DOC,  IP,  TIPO,  TABLA,  ISQL) VALUES ('1625142715',  '9999999',  ' - ',  'i',  '', '2021-07-01 08:31:55> INSERT INTO
+                                      ANEXOS
+                                      (ANEX_CODIGO, 
+                                      ANEX_RADI_NUME, 
+                                      ANEX_TIPO, 
+                                      ANEX_TAMANO, 
+                                      ANEX_SOLO_LECT, 
+                                      ANEX_CREADOR, 
+                                      ANEX_DESC, 
+                                      ANEX_NUMERO, 
+                                      ANEX_NOMB_ARCHIVO, 
+                                      ANEX_ESTADO, 
+                                      SGD_REM_DESTINO, 
+                                      ANEX_FECH_ANEX, 
+                                      ANEX_BORRADO)
+                                  VALUES
+                                      (^2021534106533200004^, 
+                                      20215341065332, 
+                                      17, 
+                                      4138, 
+                                      ^N^, 
+                                      ^CLASIFICADOR^, 
+                                      ^ADJUNTO A CORREO ELECTR&OACUTE;NICO: OUTLOOK-TL3OR2ZO.PNG^
+                                      , 4
+                                      , ^2021534106533200004.PNG^
+                                      , 0
+                                      , 1
+                                      , (CURRENT_TIMESTAMP+INTERVAL^0 DAYS^)
+                                      , ^N^)')
+-----
+-----
+(postgres7): INSERT INTO SGD_AUDITORIA (FECHA,  USUA_DOC,  IP,  TIPO,  TABLA,  ISQL) VALUES ('1625142715',  '9999999',  ' - ',  'i',  '', '2021-07-01 08:31:55> INSERT INTO
+                                      ANEXOS
+                                      (ANEX_CODIGO, 
+                                      ANEX_RADI_NUME, 
+                                      ANEX_TIPO, 
+                                      ANEX_TAMANO, 
+                                      ANEX_SOLO_LECT, 
+                                      ANEX_CREADOR, 
+                                      ANEX_DESC, 
+                                      ANEX_NUMERO, 
+                                      ANEX_NOMB_ARCHIVO, 
+                                      ANEX_ESTADO, 
+                                      SGD_REM_DESTINO, 
+                                      ANEX_FECH_ANEX, 
+                                      ANEX_BORRADO)
+                                  VALUES
+                                      (^2021534106533200004^, 
+                                      20215341065332, 
+                                      17, 
+                                      4138, 
+                                      ^N^, 
+                                      ^CLASIFICADOR^, 
+                                      ^ADJUNTO A CORREO ELECTR&OACUTE;NICO: OUTLOOK-TL3OR2ZO.PNG^
+                                      , 4
+                                      , ^2021534106533200004.PNG^
+                                      , 0
+                                      , 1
+                                      , (CURRENT_TIMESTAMP+INTERVAL^0 DAYS^)
+                                      , ^N^)')
+-----
+-----
+(postgres7): INSERT INTO
+                                      ANEXOS
+                                      (ANEX_CODIGO, 
+                                      ANEX_RADI_NUME, 
+                                      ANEX_TIPO, 
+                                      ANEX_TAMANO, 
+                                      ANEX_SOLO_LECT, 
+                                      ANEX_CREADOR, 
+                                      ANEX_DESC, 
+                                      ANEX_NUMERO, 
+                                      ANEX_NOMB_ARCHIVO, 
+                                      ANEX_ESTADO, 
+                                      SGD_REM_DESTINO, 
+                                      ANEX_FECH_ANEX, 
+                                      ANEX_BORRADO)
+                                  VALUES
+                                      ('2021534106533200004', 
+                                      20215341065332, 
+                                      17, 
+                                      4138, 
+                                      'n', 
+                                      'CLASIFICADOR', 
+                                      'Adjunto a correo electr&oacute;nico: Outlook-tl3or2zo.png'
+                                      , 4
+                                      , '2021534106533200004.png'
+                                      , 0
+                                      , 1
+                                      , (CURRENT_TIMESTAMP+interval'0 days')
+                                      , 'N')
+-----
+-----
+(postgres7): SELECT MAX(ANEX_NUMERO) AS NUM_ANEX FROM ANEXOS WHERE ANEX_RADI_NUME = 20215341065332
+-----
+5-----
+(postgres7): SELECT ANEX_TIPO_CODI FROM ANEXOS_TIPO WHERE ANEX_TIPO_EXT='png'
+-----
+-----
+(postgres7): INSERT INTO SGD_AUDITORIA (FECHA,  USUA_DOC,  IP,  TIPO,  TABLA,  ISQL) VALUES ('1625142715',  '9999999',  ' - ',  'i',  '', '2021-07-01 08:31:55> INSERT INTO
+                                      ANEXOS
+                                      (ANEX_CODIGO, 
+                                      ANEX_RADI_NUME, 
+                                      ANEX_TIPO, 
+                                      ANEX_TAMANO, 
+                                      ANEX_SOLO_LECT, 
+                                      ANEX_CREADOR, 
+                                      ANEX_DESC, 
+                                      ANEX_NUMERO, 
+                                      ANEX_NOMB_ARCHIVO, 
+                                      ANEX_ESTADO, 
+                                      SGD_REM_DESTINO, 
+                                      ANEX_FECH_ANEX, 
+                                      ANEX_BORRADO)
+                                  VALUES
+                                      (^2021534106533200005^, 
+                                      20215341065332, 
+                                      17, 
+                                      4056, 
+                                      ^N^, 
+                                      ^CLASIFICADOR^, 
+                                      ^ADJUNTO A CORREO ELECTR&OACUTE;NICO: OUTLOOK-ZJ0QGEB3.PNG^
+                                      , 5
+                                      , ^2021534106533200005.PNG^
+                                      , 0
+                                      , 1
+                                      , (CURRENT_TIMESTAMP+INTERVAL^0 DAYS^)
+                                      , ^N^)')
+-----
+-----
+(postgres7): INSERT INTO SGD_AUDITORIA (FECHA,  USUA_DOC,  IP,  TIPO,  TABLA,  ISQL) VALUES ('1625142715',  '9999999',  ' - ',  'i',  '', '2021-07-01 08:31:55> INSERT INTO
+                                      ANEXOS
+                                      (ANEX_CODIGO, 
+                                      ANEX_RADI_NUME, 
+                                      ANEX_TIPO, 
+                                      ANEX_TAMANO, 
+                                      ANEX_SOLO_LECT, 
+                                      ANEX_CREADOR, 
+                                      ANEX_DESC, 
+                                      ANEX_NUMERO, 
+                                      ANEX_NOMB_ARCHIVO, 
+                                      ANEX_ESTADO, 
+                                      SGD_REM_DESTINO, 
+                                      ANEX_FECH_ANEX, 
+                                      ANEX_BORRADO)
+                                  VALUES
+                                      (^2021534106533200005^, 
+                                      20215341065332, 
+                                      17, 
+                                      4056, 
+                                      ^N^, 
+                                      ^CLASIFICADOR^, 
+                                      ^ADJUNTO A CORREO ELECTR&OACUTE;NICO: OUTLOOK-ZJ0QGEB3.PNG^
+                                      , 5
+                                      , ^2021534106533200005.PNG^
+                                      , 0
+                                      , 1
+                                      , (CURRENT_TIMESTAMP+INTERVAL^0 DAYS^)
+                                      , ^N^)')
+-----
+-----
+(postgres7): INSERT INTO
+                                      ANEXOS
+                                      (ANEX_CODIGO, 
+                                      ANEX_RADI_NUME, 
+                                      ANEX_TIPO, 
+                                      ANEX_TAMANO, 
+                                      ANEX_SOLO_LECT, 
+                                      ANEX_CREADOR, 
+                                      ANEX_DESC, 
+                                      ANEX_NUMERO, 
+                                      ANEX_NOMB_ARCHIVO, 
+                                      ANEX_ESTADO, 
+                                      SGD_REM_DESTINO, 
+                                      ANEX_FECH_ANEX, 
+                                      ANEX_BORRADO)
+                                  VALUES
+                                      ('2021534106533200005', 
+                                      20215341065332, 
+                                      17, 
+                                      4056, 
+                                      'n', 
+                                      'CLASIFICADOR', 
+                                      'Adjunto a correo electr&oacute;nico: Outlook-zj0qgeb3.png'
+                                      , 5
+                                      , '2021534106533200005.png'
+                                      , 0
+                                      , 1
+                                      , (CURRENT_TIMESTAMP+interval'0 days')
+                                      , 'N')
+-----
+-----
+(postgres7): SELECT MAX(ANEX_NUMERO) AS NUM_ANEX FROM ANEXOS WHERE ANEX_RADI_NUME = 20215341065332
+-----
+6-----
+(postgres7): SELECT ANEX_TIPO_CODI FROM ANEXOS_TIPO WHERE ANEX_TIPO_EXT='png'
+-----
+-----
+(postgres7): INSERT INTO SGD_AUDITORIA (FECHA,  USUA_DOC,  IP,  TIPO,  TABLA,  ISQL) VALUES ('1625142715',  '9999999',  ' - ',  'i',  '', '2021-07-01 08:31:55> INSERT INTO
+                                      ANEXOS
+                                      (ANEX_CODIGO, 
+                                      ANEX_RADI_NUME, 
+                                      ANEX_TIPO, 
+                                      ANEX_TAMANO, 
+                                      ANEX_SOLO_LECT, 
+                                      ANEX_CREADOR, 
+                                      ANEX_DESC, 
+                                      ANEX_NUMERO, 
+                                      ANEX_NOMB_ARCHIVO, 
+                                      ANEX_ESTADO, 
+                                      SGD_REM_DESTINO, 
+                                      ANEX_FECH_ANEX, 
+                                      ANEX_BORRADO)
+                                  VALUES
+                                      (^2021534106533200006^, 
+                                      20215341065332, 
+                                      17, 
+                                      5761, 
+                                      ^N^, 
+                                      ^CLASIFICADOR^, 
+                                      ^ADJUNTO A CORREO ELECTR&OACUTE;NICO: OUTLOOK-W3CRBXDF.PNG^
+                                      , 6
+                                      , ^2021534106533200006.PNG^
+                                      , 0
+                                      , 1
+                                      , (CURRENT_TIMESTAMP+INTERVAL^0 DAYS^)
+                                      , ^N^)')
+-----
+-----
+(postgres7): INSERT INTO SGD_AUDITORIA (FECHA,  USUA_DOC,  IP,  TIPO,  TABLA,  ISQL) VALUES ('1625142715',  '9999999',  ' - ',  'i',  '', '2021-07-01 08:31:55> INSERT INTO
+                                      ANEXOS
+                                      (ANEX_CODIGO, 
+                                      ANEX_RADI_NUME, 
+                                      ANEX_TIPO, 
+                                      ANEX_TAMANO, 
+                                      ANEX_SOLO_LECT, 
+                                      ANEX_CREADOR, 
+                                      ANEX_DESC, 
+                                      ANEX_NUMERO, 
+                                      ANEX_NOMB_ARCHIVO, 
+                                      ANEX_ESTADO, 
+                                      SGD_REM_DESTINO, 
+                                      ANEX_FECH_ANEX, 
+                                      ANEX_BORRADO)
+                                  VALUES
+                                      (^2021534106533200006^, 
+                                      20215341065332, 
+                                      17, 
+                                      5761, 
+                                      ^N^, 
+                                      ^CLASIFICADOR^, 
+                                      ^ADJUNTO A CORREO ELECTR&OACUTE;NICO: OUTLOOK-W3CRBXDF.PNG^
+                                      , 6
+                                      , ^2021534106533200006.PNG^
+                                      , 0
+                                      , 1
+                                      , (CURRENT_TIMESTAMP+INTERVAL^0 DAYS^)
+                                      , ^N^)')
+-----
+-----
+(postgres7): INSERT INTO
+                                      ANEXOS
+                                      (ANEX_CODIGO, 
+                                      ANEX_RADI_NUME, 
+                                      ANEX_TIPO, 
+                                      ANEX_TAMANO, 
+                                      ANEX_SOLO_LECT, 
+                                      ANEX_CREADOR, 
+                                      ANEX_DESC, 
+                                      ANEX_NUMERO, 
+                                      ANEX_NOMB_ARCHIVO, 
+                                      ANEX_ESTADO, 
+                                      SGD_REM_DESTINO, 
+                                      ANEX_FECH_ANEX, 
+                                      ANEX_BORRADO)
+                                  VALUES
+                                      ('2021534106533200006', 
+                                      20215341065332, 
+                                      17, 
+                                      5761, 
+                                      'n', 
+                                      'CLASIFICADOR', 
+                                      'Adjunto a correo electr&oacute;nico: Outlook-w3crbxdf.png'
+                                      , 6
+                                      , '2021534106533200006.png'
+                                      , 0
+                                      , 1
+                                      , (CURRENT_TIMESTAMP+interval'0 days')
+                                      , 'N')
+-----
+-----
+(postgres7): INSERT INTO SGD_AUDITORIA (FECHA,  USUA_DOC,  IP,  TIPO,  TABLA,  ISQL) VALUES ('1625142715',  '9999999',  ' - ',  'u',  'RADICADO', '2021-07-01 08:31:55> UPDATE RADICADO SET RADI_NUME_ANEXO=4 WHERE RADI_NUME_RADI=20215341065332')
+-----
+-----
+(postgres7): INSERT INTO SGD_AUDITORIA (FECHA,  USUA_DOC,  IP,  TIPO,  TABLA,  ISQL) VALUES ('1625142715',  '9999999',  ' - ',  'u',  'RADICADO', '2021-07-01 08:31:55> UPDATE RADICADO SET RADI_NUME_ANEXO=4 WHERE RADI_NUME_RADI=20215341065332')
+-----
+-----
+(postgres7): UPDATE RADICADO SET RADI_NUME_ANEXO=4 WHERE RADI_NUME_RADI=20215341065332
+-----
+-Para el radicado 20215341065332 se crearon correctamente los anexos 2021534106533200003,2021534106533200004,2021534106533200005,2021534106533200006
+-----
+(postgres7): INSERT INTO SGD_AUDITORIA (FECHA,  USUA_DOC,  IP,  TIPO,  TABLA,  ISQL) VALUES ('1625142715',  '9999999',  ' - ',  'u',  'RADICADO', '2021-07-01 07:31:55> UPDATE RADICADO SET RADI_PATH=^2021/534/20215341065332.PDF^ WHERE RADI_NUME_RADI=^20215341065332^')
+-----
+-----
+(postgres7): INSERT INTO SGD_AUDITORIA (FECHA,  USUA_DOC,  IP,  TIPO,  TABLA,  ISQL) VALUES ('1625142715',  '9999999',  ' - ',  'u',  'RADICADO', '2021-07-01 07:31:55> UPDATE RADICADO SET RADI_PATH=^2021/534/20215341065332.PDF^ WHERE RADI_NUME_RADI=^20215341065332^')
+-----
+-----
+(postgres7): UPDATE RADICADO SET RADI_PATH='2021/534/20215341065332.pdf' where RADI_NUME_RADI='20215341065332'
+-----
+-----
+(postgres7): select RADI_NUME_RADI,  RADI_PATH,  RA_ASUN
+                from RADICADO
+                where RADI_NUME_RADI IN (20215341065332)
+-----
+<?
+  include "../config.php";
+  $admPHPMailer = $correoSaliente;
+  $userPHPMailer = $correoSaliente;
+  $passwdPHPMailer = $passwordCorreoSaliente;
+  $correoSalienteFormWeb = $correoSaliente;
+  $passwordCorreoSalienteFormWeb = $passwordCorreoSaliente;
+  $hostPHPMailer = $servidorSmtp;  // Para fuera Gmail es "ssl://smtp.gmail.com"
+  $portPHPMailer = $puertoSmtp;    // Para Gmail el Puerto es "465"
+  $debugPHPMailer = "1";  // Si esta en 2 mostrara una depuracion al enviar correo.  En 1 los evita.
+  $asuntoMailReasignado = "Llegada de Radicado $radicadosSelText";
+  $asuntoMailRadicado = "Llegada de Radicado nuevo $radicadosSelText";
+  $asuntoMailInformado = "Lo han informado de un radicado $radicadosSelText";
+  $asuntoMailNotificaTipoDoc = "Radicado  Vencido $radicadosSelText";
+  // $usuarioEmailPQRS     = "atencionpqrs";
+
+  /* Reemplazando
+  $admPHPMailer = "correlibre@gmail.com";
+  $userPHPMailer = "correlibre";
+  $passwdPHPMailer = 'xxxxxx';
+  $hostPHPMailer = "ssl://smtp.gmail.com";      // Para fuera Gmail es "ssl://smtp.gmail.com"
+  $portPHPMailer = "465";                         // Para Gmail el Puerto es "465"
+  $debugPHPMailer = "1";  // Si esta en 2 mostrara una depuracion al enviar correo.  En 1 los evita.
+  $asuntoMailReasignado = "Llegada de Radicado $radicadosSelText";
+  $asuntoMailRadicado = "Llegada de Radicado nuevo $radicadosSelText";
+  $asuntoMailInformado = "Lo han informado de un radicado $radicadosSelText";
+  $asuntoMailNotificaTipoDoc = "Radicado  Vencido $radicadosSelText";
+  $servidorOrfeoBodega = "http://192.168.0.12/orfeo-3.8.0/bodega/";
+  $usuarioEmailPQRS     = "atencionpqrs";
+  $emailPQRS            = "atencionpqrs@entidad.gov.co";
+  $passwordEmailPQRS    = "contraseñacorreo";
+  #Si es un exchange esto puede ser necesario
+  #$tipoAutenticacion    = "NTLM";
+  */
+?>
+<br><b> - Enviado correctamente a:</b>  atencionciudadano@supertransporte.gov.co</br>
+***********POR AQUI VA EL CODIGO**********SE MUEVE EL RADICADO A LA BANDEJA RADICADOSAQUI SE ELIMINA DEFINITIVAMENTE******************SE CIERRA LA CONEXION

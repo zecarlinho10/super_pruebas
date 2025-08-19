@@ -1,0 +1,40 @@
+#error{
+    text-align: center;
+    color: #d44c48;
+}
+
+#correcto{
+    text-align: center;
+    color: #5cb85c;
+}
+
+.tipocajas{
+    display: flex;
+    margin-left: 45%;
+    
+}
+
+.tipocajas > button{
+    margin-left: 20px;
+}
+
+#estado_0{
+    width: 15px;
+    height: 15px;
+    -moz-border-radius: 50%;
+    -webkit-border-radius: 50%;
+    border-radius: 50%;
+    background:#48d45e;
+}
+
+#estado_1{
+    width: 15px;
+    height: 15px;
+    -moz-border-radius: 50%;
+    -webkit-border-radius: 50%;
+    border-radius: 50%;
+    background:#d44c48; 
+}
+#formContiner{
+    border: 10px solid black;
+}

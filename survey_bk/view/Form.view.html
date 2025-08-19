@@ -1,0 +1,35 @@
+{*
+*@author Cesar Buelvas
+*@mail cejebuto@gmail.com
+*@date 01/02/2017
+*}
+{include file='../template/header.tpl'}
+<div class="panel panel-primary">
+	<div class="panel-heading">
+       <div class="row">
+		    <div class="col-xs-12 col-md-8"><h1>{$titulo}</h1></div>
+		    <div class="col-xs-6 col-md-4">
+				<div align="right" style="padding-top:8px">
+					<div class="btn-toolbar" role="toolbar">
+					  <div class="btn-group">
+					    <a href="index.php?mod=survey&controlador=Survey&accion=newForm" class="btn btn-success"><i class="fa fa-plus" aria-hidden="true"></i> Nuevo Formulario  </a>
+					  </div>
+					  	<div class="btn-group">
+					      <a href="index.php?mod=Survey&controlador=Survey&accion=tolist" class="btn btn-warning"><i class="fa fa-arrow-left" aria-hidden="true"></i> Atras </a>
+					  </div>
+					</div>
+				</div>
+		    </div>
+		</div>
+	</div>
+	<div class="panel-body">
+		<div >
+			{$formulario}
+		</div>
+	</div>
+</div>
+{if $dist|is_array}
+	{foreach name=dist from=$dist item=nombre}
+		<script src="{$nombre}"></script>
+	{/foreach}
+{/if}

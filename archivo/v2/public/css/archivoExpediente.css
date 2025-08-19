@@ -1,0 +1,77 @@
+
+
+.container-title {
+    font-size: 2rem;
+    background-color: white;
+    border-left: 1px #d8d8d8 solid;
+    border-right: 1px #d8d8d8 solid;
+    border-top: 1px #d8d8d8 solid;
+}
+
+.container-info {
+    border-left: 1px #d8d8d8 solid;
+    border-right: 1px #d8d8d8 solid;
+}
+
+a {
+    margin: 0;
+    transition: all .4s;
+    -webkit-transition: all .4s;
+    -o-transition: all .4s;
+    -moz-transition: all .4s;
+}
+
+a:focus {
+    outline: none!important;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+.fs-18 {
+    font-size: 16px;
+}
+
+.info-location {
+    vertical-align: bottom;
+}
+
+.info-location img {
+    margin-right: 8px;
+    margin-left: 13px;
+}
+
+.imgSticker {
+    vertical-align: bottom;
+}
+
+.imgSticker:hover {
+    cursor: pointer;
+}
+
+.info-location span {
+    vertical-align: bottom;
+}
+
+.pl-13 {
+    padding-left: 13px;
+}
+
+.header-table {
+    font-size: 19px;
+    vertical-align: middle;
+    padding-top: 5px;
+    padding-left: 10px;
+}
+
+.folios-selected {
+    font-size: 18px;
+    vertical-align: bottom;
+}
+
+
+.swal2-popup {
+    font-size: 1.5rem;
+    width: 50rem;
+}

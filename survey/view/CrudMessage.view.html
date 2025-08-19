@@ -1,0 +1,15 @@
+{*
+*@author Cesar Buelvas
+*@mail cejebuto@gmail.com
+*@date 01/02/2017
+*}
+{include file='../template/header.tpl'}
+{if $redirect==true}
+	<script>window.location='{$href_back}';</script>
+{/if}
+
+<h2>{$titulo}</h2>
+<br>
+<div class="{$class}">{$msg}</div>
+<br>
+<a class="btn btn-primary" href="{$href_back}"><i class="fa fa-long-arrow-left" aria-hidden="true"></i> Volver </a>
